@@ -1,13 +1,13 @@
 {
  "brandCount": 3518,
  "catalog": "catalog.json",
- "catalogSha256": "9cf01a84d6f4bc8389c8209420caa01e83bf324150fd1fc7353d538c62045d79",
- "contentSha256": "3a73de3fd7f9250ab5660f626f18e0a437501d000e417c7be647906a64448601",
- "generatedAt": "2026-11-27T08:43:08Z",
+ "catalogSha256": "0da307bcc0884165693d29155e170b4a4bbde1eb9d9cb8d66ede7db74a202fb5",
+ "contentSha256": "1d5284ae3aff794a18ed12d3904331ee008166569db70138d52d4dbfbe966201",
+ "generatedAt": "2026-11-30T08:34:05Z",
  "mode": "canli-durum",
  "sourceCounts": {
   "boykotdedektifi": 3170,
   "bykt": 1310
  },
- "version": 2026112708
+ "version": 2026113008
 }
