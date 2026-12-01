@@ -2083,11 +2083,11 @@
     "marka_adi": "Aquafresh",
     "kategori": "Diş Bakımı",
     "marka_gorselinin_dosya_yolu": "https://boykotservisi.com/uploads/brands/aquafresh-872.webp",
-    "boykot_dedektifi_boykot_durumu": "Uygun",
+    "boykot_dedektifi_boykot_durumu": "İkincil Boykot",
     "boykot_dedektifi_kanit_url": "https://boykotdedektifi.com/b/aquafresh-872",
     "bykt_org_boykot_durumu": "Kesin Boykot",
     "bykt_org_kanit_url": "https://bykt.org/marka/aquafresh",
-    "updated_at": "2026-11-09T18:57:05.429652"
+    "updated_at": "2026-12-01T16:13:17.842647"
   },
   {
     "id": "837fdfe9-34bc-42f5-a807-98322a049176",
@@ -10268,21 +10268,10 @@
     "kategori": "Teknolojik Cihazlar",
     "marka_gorselinin_dosya_yolu": "https://boykotservisi.com/uploads/brands/dji-2946.webp",
     "boykot_dedektifi_boykot_durumu": "Boykot",
-    "boykot_dedektifi_kanit_url": "https://boykotdedektifi.com/b/dji2-2946",
+    "boykot_dedektifi_kanit_url": "https://boykotdedektifi.com/b/dji-2946",
     "bykt_org_boykot_durumu": "Kesin Boykot",
     "bykt_org_kanit_url": "https://bykt.org/marka/dji",
-    "updated_at": "2026-11-09T18:57:05.429652"
-  },
-  {
-    "id": "497f428a-e8ed-5ff5-9ddb-4b519e233577",
-    "marka_adi": "Djı",
-    "kategori": "Teknolojik Cihazlar",
-    "marka_gorselinin_dosya_yolu": "https://boykotservisi.com/uploads/brands/dji-2122.webp",
-    "boykot_dedektifi_boykot_durumu": "Boykot",
-    "boykot_dedektifi_kanit_url": "https://boykotdedektifi.com/b/dji-2122",
-    "bykt_org_boykot_durumu": null,
-    "bykt_org_kanit_url": null,
-    "updated_at": "2026-11-09T19:53:32.187894"
+    "updated_at": "2026-12-01T16:13:17.842647"
   },
   {
     "id": "848f8745-6e91-4ada-98da-9dcdb1684c99",
@@ -12093,11 +12082,11 @@
     "marka_adi": "Epson",
     "kategori": "Teknolojik Cihazlar",
     "marka_gorselinin_dosya_yolu": "https://boykotservisi.com/uploads/brands/epson-2552.webp",
-    "boykot_dedektifi_boykot_durumu": "İkincil Boykot",
+    "boykot_dedektifi_boykot_durumu": "Uygun",
     "boykot_dedektifi_kanit_url": "https://boykotdedektifi.com/b/epson-2552",
     "bykt_org_boykot_durumu": "İnsafa Bağlı",
     "bykt_org_kanit_url": "https://bykt.org/marka/epson",
-    "updated_at": "2026-11-09T18:57:05.429652"
+    "updated_at": "2026-12-01T16:13:17.842647"
   },
   {
     "id": "43734654-1706-45b1-a537-53e79564a7ea",
