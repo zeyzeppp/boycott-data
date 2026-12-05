@@ -182,12 +182,12 @@
   },
   {
    "marka_adi": "Decathlon",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "İşletme",
+    "Ayakkabı",
     "E-ticaret",
-    "Ayakkabı"
+    "Giyim-Tekstil",
+    "İşletme"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/decathlon-2034.webp",
@@ -195,10 +195,10 @@
   },
   {
    "marka_adi": "Puma",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/puma-74.webp",
@@ -206,10 +206,10 @@
   },
   {
    "marka_adi": "Skechers",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/skechers-73.webp",
@@ -217,10 +217,10 @@
   },
   {
    "marka_adi": "Nike",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/nike-75.webp",
@@ -228,10 +228,10 @@
   },
   {
    "marka_adi": "Columbia",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/columbia-1223.webp",
@@ -239,10 +239,10 @@
   },
   {
    "marka_adi": "Adidas",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/adidas-65.webp",
@@ -250,10 +250,10 @@
   },
   {
    "marka_adi": "Salomon",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/salomon-2091.webp",
@@ -261,10 +261,10 @@
   },
   {
    "marka_adi": "Guess",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Ayakkabı",
+    "Giyim-Tekstil",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -273,10 +273,10 @@
   },
   {
    "marka_adi": "Vans",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/drawable/vans.webp",
@@ -284,10 +284,10 @@
   },
   {
    "marka_adi": "Under Armour",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/under-armour-1949.webp",
@@ -295,10 +295,10 @@
   },
   {
    "marka_adi": "Hummel",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand3/Hummel-269596.svg",
@@ -306,10 +306,10 @@
   },
   {
    "marka_adi": "New Balance",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/new-balance-76.webp",
@@ -317,10 +317,10 @@
   },
   {
    "marka_adi": "Reebok",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/reebok-79.webp",
@@ -328,10 +328,10 @@
   },
   {
    "marka_adi": "Asics",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/asics-955.webp",
@@ -339,10 +339,10 @@
   },
   {
    "marka_adi": "Lacoste",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/lacoste-77.webp",
@@ -350,10 +350,10 @@
   },
   {
    "marka_adi": "Zara",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/zara-82.webp",
@@ -361,10 +361,10 @@
   },
   {
    "marka_adi": "Bershka",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/bershka-83.webp",
@@ -372,10 +372,10 @@
   },
   {
    "marka_adi": "Stradivarius",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/stradivarius-2040.webp",
@@ -383,10 +383,10 @@
   },
   {
    "marka_adi": "Pull&Bear",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/pull-bear-85.webp",
@@ -424,10 +424,10 @@
   },
   {
    "marka_adi": "The North Face",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/the-north-face-88.webp",
@@ -445,10 +445,10 @@
   },
   {
    "marka_adi": "Gucci",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Ayakkabı",
+    "Giyim-Tekstil",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "İkincil Boykot",
@@ -457,10 +457,10 @@
   },
   {
    "marka_adi": "Prada",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/prada-94.webp",
@@ -478,10 +478,10 @@
   },
   {
    "marka_adi": "Lescon",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/lescon-2390.webp",
@@ -489,11 +489,11 @@
   },
   {
    "marka_adi": "Gap",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
+    "Ayakkabı",
     "Bebek Ürünleri",
-    "Ayakkabı"
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/gap-91.webp",
@@ -501,10 +501,10 @@
   },
   {
    "marka_adi": "Fila",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/fila-1373.webp",
@@ -512,12 +512,12 @@
   },
   {
    "marka_adi": "Versace",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Ayakkabı",
-    "Parfüm-Koku Spreyleri",
-    "Mobilya"
+    "Giyim-Tekstil",
+    "Mobilya",
+    "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/drawable/vercase.webp",
@@ -525,10 +525,10 @@
   },
   {
    "marka_adi": "Gant",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/gant-1403.webp",
@@ -536,11 +536,11 @@
   },
   {
    "marka_adi": "Burberry",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
+    "Ayakkabı",
     "Giyim-Tekstil",
     "Kozmetik",
-    "Ayakkabı",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "İkincil Boykot",
@@ -549,10 +549,10 @@
   },
   {
    "marka_adi": "Oysho",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/oysho-2312.webp",
@@ -560,10 +560,10 @@
   },
   {
    "marka_adi": "Michael Kors",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Ayakkabı",
+    "Giyim-Tekstil",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "İkincil Boykot",
@@ -572,10 +572,10 @@
   },
   {
    "marka_adi": "Merrell",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/merrell-2233.webp",
@@ -583,10 +583,10 @@
   },
   {
    "marka_adi": "Timberland",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/timberland-92.webp",
@@ -594,10 +594,10 @@
   },
   {
    "marka_adi": "Hugo Boss",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/hugo-boss-99.webp",
@@ -605,10 +605,10 @@
   },
   {
    "marka_adi": "Ninewest",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/ninewest-2317.webp",
@@ -646,10 +646,10 @@
   },
   {
    "marka_adi": "Boss",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/boss.webp",
@@ -657,10 +657,10 @@
   },
   {
    "marka_adi": "Elle",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/elle-1331.webp",
@@ -668,10 +668,10 @@
   },
   {
    "marka_adi": "Champion",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/champion-102.webp",
@@ -679,10 +679,10 @@
   },
   {
    "marka_adi": "Marc’o Polo",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/marc-o-polo-1600.webp",
@@ -700,10 +700,10 @@
   },
   {
    "marka_adi": "Adidas Grup",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/adidas-grup-93.webp",
@@ -721,11 +721,11 @@
   },
   {
    "marka_adi": "Ted Baker",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ev Ürünleri",
     "Ayakkabı",
+    "Ev Ürünleri",
+    "Giyim-Tekstil",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -734,11 +734,11 @@
   },
   {
    "marka_adi": "Lotto",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
+    "Ayakkabı",
     "Eğlence",
-    "Ayakkabı"
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/lotto-2997.webp",
@@ -746,10 +746,10 @@
   },
   {
    "marka_adi": "Eastpak",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/eastpak-1343.webp",
@@ -757,11 +757,11 @@
   },
   {
    "marka_adi": "Jack Wolfskin",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
+    "Ayakkabı",
     "Giyim-Tekstil",
-    "Seyahat-Konaklama",
-    "Ayakkabı"
+    "Seyahat-Konaklama"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/jack-wolfskin-2650.webp",
@@ -789,10 +789,10 @@
   },
   {
    "marka_adi": "Wilson",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/wilson-1986.webp",
@@ -800,10 +800,10 @@
   },
   {
    "marka_adi": "Brooks",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/brooks-2921.webp",
@@ -811,10 +811,10 @@
   },
   {
    "marka_adi": "Chaussea",
-   "kategori": "İşletme",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "İşletme",
-    "Ayakkabı"
+    "Ayakkabı",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/chaussea-1212.webp",
@@ -822,10 +822,10 @@
   },
   {
    "marka_adi": "American Eagle",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/american-eagle-117.webp",
@@ -883,10 +883,10 @@
   },
   {
    "marka_adi": "Li-Ning",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/li-ning-2139.webp",
@@ -904,11 +904,11 @@
   },
   {
    "marka_adi": "Creation L",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
+    "Ayakkabı",
     "E-ticaret",
-    "Ayakkabı"
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/creation_l.webp",
@@ -916,10 +916,10 @@
   },
   {
    "marka_adi": "Aldo",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/aldo-3231.webp",
@@ -927,10 +927,10 @@
   },
   {
    "marka_adi": "Freed Paris",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/freed-paris-1377.webp",
@@ -938,10 +938,10 @@
   },
   {
    "marka_adi": "Nine West",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/nine-west-3021.webp",
@@ -959,11 +959,11 @@
   },
   {
    "marka_adi": "Kipsta",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
+    "Ayakkabı",
     "Eğlence",
-    "Ayakkabı"
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/kipsta-3193.webp",
@@ -981,10 +981,10 @@
   },
   {
    "marka_adi": "Potamy",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/potamy-3129.webp",
@@ -992,10 +992,10 @@
   },
   {
    "marka_adi": "Balenciaga",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/balenciaga-3167.webp",
@@ -1003,12 +1003,12 @@
   },
   {
    "marka_adi": "Modanisa",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "İşletme",
+    "Ayakkabı",
     "E-ticaret",
-    "Ayakkabı"
+    "Giyim-Tekstil",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/modanisa-3015.webp",
@@ -1016,10 +1016,10 @@
   },
   {
    "marka_adi": "Atomic",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/atomic-2982.webp",
@@ -1027,10 +1027,10 @@
   },
   {
    "marka_adi": "Peak Performance",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/peak-performance-2979.webp",
@@ -1038,10 +1038,10 @@
   },
   {
    "marka_adi": "Armada Skis",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/armada-skis-2978.webp",
@@ -1049,10 +1049,10 @@
   },
   {
    "marka_adi": "Eurosoft",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ayakkabı"
+    "Ayakkabı",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/eurosoft-3130.webp",
@@ -1060,11 +1060,11 @@
   },
   {
    "marka_adi": "Fitmoda",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ayakkabı",
    "kategoriler": [
-    "Giyim-Tekstil",
+    "Ayakkabı",
     "E-ticaret",
-    "Ayakkabı"
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/fitmoda-4159.webp",
@@ -1085,8 +1085,8 @@
    "kategori": "Bebek Ürünleri",
    "kategoriler": [
     "Bebek Ürünleri",
-    "Saç Bakımı",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/dalin-1032.webp",
@@ -1114,11 +1114,11 @@
   },
   {
    "marka_adi": "Mustela",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Bebek Ürünleri",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/mustela-2229.webp",
@@ -1156,10 +1156,10 @@
   },
   {
    "marka_adi": "Fisher Price",
-   "kategori": "Oyuncak",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Oyuncak",
-    "Bebek Ürünleri"
+    "Bebek Ürünleri",
+    "Oyuncak"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/fisher-price-931.webp",
@@ -1177,11 +1177,11 @@
   },
   {
    "marka_adi": "Hayat Kimya",
-   "kategori": "Şirket",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Şirket",
     "Bebek Ürünleri",
-    "Peçete"
+    "Peçete",
+    "Şirket"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/hayat-kimya-2101.webp",
@@ -1249,10 +1249,10 @@
   },
   {
    "marka_adi": "Kanz",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Bebek Ürünleri",
+    "Giyim-Tekstil",
     "Otomotiv Ürünleri"
    ],
    "boykot_durumu": "Uygun",
@@ -1271,10 +1271,10 @@
   },
   {
    "marka_adi": "B&G Store",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Bebek Ürünleri"
+    "Bebek Ürünleri",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/b-g-store-989.webp",
@@ -1414,10 +1414,10 @@
   },
   {
    "marka_adi": "Hero Kids",
-   "kategori": "Temel Gıda",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Temel Gıda",
-    "Bebek Ürünleri"
+    "Bebek Ürünleri",
+    "Temel Gıda"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/hero-kids-481.webp",
@@ -1429,8 +1429,8 @@
    "kategoriler": [
     "Bebek Ürünleri",
     "Cilt Bakımı",
-    "Saç Bakımı",
     "Deterjan",
+    "Saç Bakımı",
     "Yüzey Temizliği"
    ],
    "boykot_durumu": "Uygun",
@@ -1489,6 +1489,17 @@
    "kanit_url": "https://boykotdedektifi.com/b/baby-go-990"
   },
   {
+   "marka_adi": "Hipp",
+   "kategori": "Bebek Ürünleri",
+   "kategoriler": [
+    "Bebek Ürünleri",
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/hipp-4149.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/hipp-4149"
+  },
+  {
    "marka_adi": "Baby One",
    "kategori": "Bebek Ürünleri",
    "kategoriler": [
@@ -1497,17 +1508,6 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/baby-one-992.webp",
    "kanit_url": "https://boykotdedektifi.com/b/baby-one-992"
-  },
-  {
-   "marka_adi": "Hipp",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda",
-    "Bebek Ürünleri"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/hipp-4149.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/hipp-4149"
   },
   {
    "marka_adi": "Nutramigen",
@@ -1721,10 +1721,10 @@
   },
   {
    "marka_adi": "Tatarası",
-   "kategori": "Temel Gıda",
+   "kategori": "Bebek Ürünleri",
    "kategoriler": [
-    "Temel Gıda",
-    "Bebek Ürünleri"
+    "Bebek Ürünleri",
+    "Temel Gıda"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/tatarasi-3153.webp",
@@ -1742,10 +1742,10 @@
   },
   {
    "marka_adi": "Vestel",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Beyaz Eşya"
+    "Beyaz Eşya",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/vestel-719.webp",
@@ -1856,10 +1856,10 @@
   },
   {
    "marka_adi": "Regal",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Beyaz Eşya"
+    "Beyaz Eşya",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/regal-734.webp",
@@ -1867,11 +1867,11 @@
   },
   {
    "marka_adi": "TCL",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "Teknolojik Cihazlar",
     "Beyaz Eşya",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/tcl-2280.webp",
@@ -1879,10 +1879,10 @@
   },
   {
    "marka_adi": "Seg",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Beyaz Eşya"
+    "Beyaz Eşya",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/seg-1898.webp",
@@ -1901,12 +1901,12 @@
   },
   {
    "marka_adi": "Kumtel",
-   "kategori": "İşletme",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "İşletme",
     "Beyaz Eşya",
     "E-ticaret",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/kumtel-2196.webp",
@@ -1968,6 +1968,17 @@
    "kanit_url": "https://boykotdedektifi.com/b/electro-depot-1329"
   },
   {
+   "marka_adi": "Haier",
+   "kategori": "Beyaz Eşya",
+   "kategoriler": [
+    "Beyaz Eşya",
+    "Teknolojik Cihazlar"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/haier-2966.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/haier-2966"
+  },
+  {
    "marka_adi": "Privileg",
    "kategori": "Beyaz Eşya",
    "kategoriler": [
@@ -1976,17 +1987,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/privileg-1736.webp",
    "kanit_url": "https://boykotdedektifi.com/b/privileg-1736"
-  },
-  {
-   "marka_adi": "Haier",
-   "kategori": "Teknolojik Cihazlar",
-   "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Beyaz Eşya"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/haier-2966.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/haier-2966"
   },
   {
    "marka_adi": "Whirlpool",
@@ -2136,11 +2136,11 @@
   },
   {
    "marka_adi": "Snowa",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Beyaz Eşya",
    "kategoriler": [
-    "Teknolojik Cihazlar",
     "Beyaz Eşya",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/snowa-4151.webp",
@@ -2188,11 +2188,11 @@
   },
   {
    "marka_adi": "Acer",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Bilgisayar Bileşenleri",
    "kategoriler": [
-    "Teknolojik Cihazlar",
     "Bilgisayar Bileşenleri",
-    "Teknolojik Cihaz Aksesuarları"
+    "Teknolojik Cihaz Aksesuarları",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/acer-2615.webp",
@@ -2200,13 +2200,13 @@
   },
   {
    "marka_adi": "Ülker",
-   "kategori": "Şirket",
+   "kategori": "Bisküvi",
    "kategoriler": [
-    "Şirket",
     "Bisküvi",
-    "Kek",
     "Çikolata",
-    "Gofret"
+    "Gofret",
+    "Kek",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/ulker-301.webp",
@@ -2217,9 +2217,9 @@
    "kategori": "Bisküvi",
    "kategoriler": [
     "Bisküvi",
-    "Kek",
     "Çikolata",
-    "Gofret"
+    "Gofret",
+    "Kek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/eti-32.webp",
@@ -2227,18 +2227,18 @@
   },
   {
    "marka_adi": "Torku",
-   "kategori": "İçecek",
+   "kategori": "Bisküvi",
    "kategoriler": [
-    "İçecek",
-    "Süt Ürünleri",
-    "Cips",
     "Bisküvi",
     "Çikolata",
+    "Cips",
     "Gazlı İçecekler",
     "Gofret",
+    "İçecek",
     "Kahvaltılık",
     "Kek",
     "Sakız-Şekerleme",
+    "Süt Ürünleri",
     "Temel Gıda"
    ],
    "boykot_durumu": "Uygun",
@@ -2312,16 +2312,16 @@
   },
   {
    "marka_adi": "Afia Gıda",
-   "kategori": "İçecek",
+   "kategori": "Bisküvi",
    "kategoriler": [
-    "İçecek",
-    "Cips",
     "Bisküvi",
     "Çamaşır Yumuşatıcıları",
     "Çikolata",
+    "Cips",
     "Deterjan",
     "Diş Bakımı",
     "Gofret",
+    "İçecek",
     "Kahvaltılık",
     "Kek",
     "Sabun",
@@ -2553,12 +2553,12 @@
   },
   {
    "marka_adi": "Bingo",
-   "kategori": "Deterjan",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Deterjan",
     "Çamaşır Yumuşatıcıları",
-    "Yüzey Temizliği",
-    "Sabun"
+    "Deterjan",
+    "Sabun",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/bingo-558.webp",
@@ -2576,10 +2576,10 @@
   },
   {
    "marka_adi": "ABC Deterjan",
-   "kategori": "Deterjan",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Deterjan",
-    "Çamaşır Yumuşatıcıları"
+    "Çamaşır Yumuşatıcıları",
+    "Deterjan"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/abc-deterjan-567.webp",
@@ -2597,12 +2597,12 @@
   },
   {
    "marka_adi": "Elite",
-   "kategori": "Saç Bakımı",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Saç Bakımı",
-    "Deterjan",
     "Çamaşır Yumuşatıcıları",
+    "Deterjan",
     "Sabun",
+    "Saç Bakımı",
     "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
@@ -2632,10 +2632,10 @@
   },
   {
    "marka_adi": "Actisoft",
-   "kategori": "Deterjan",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Deterjan",
-    "Çamaşır Yumuşatıcıları"
+    "Çamaşır Yumuşatıcıları",
+    "Deterjan"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/actisoft-982.webp",
@@ -2673,12 +2673,12 @@
   },
   {
    "marka_adi": "Ecover",
-   "kategori": "Deterjan",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Deterjan",
     "Çamaşır Yumuşatıcıları",
-    "Yüzey Temizliği",
-    "Sabun"
+    "Deterjan",
+    "Sabun",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/ecover-1326.webp",
@@ -2696,11 +2696,11 @@
   },
   {
    "marka_adi": "Flor",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Temizlik-Diğer",
+    "Çamaşır Yumuşatıcıları",
     "Deterjan",
-    "Çamaşır Yumuşatıcıları"
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/flor-1386.webp",
@@ -2718,13 +2718,13 @@
   },
   {
    "marka_adi": "Caldrea",
-   "kategori": "Deterjan",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Deterjan",
     "Çamaşır Yumuşatıcıları",
-    "Yüzey Temizliği",
+    "Deterjan",
     "Parfüm-Koku Spreyleri",
-    "Sabun"
+    "Sabun",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/caldrea-1238.webp",
@@ -2742,10 +2742,10 @@
   },
   {
    "marka_adi": "Klorak",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Çamaşır Yumuşatıcıları",
    "kategoriler": [
-    "Temizlik-Diğer",
     "Çamaşır Yumuşatıcıları",
+    "Temizlik-Diğer",
     "Yüzey Temizliği"
    ],
    "boykot_durumu": "Uygun",
@@ -2784,10 +2784,10 @@
   },
   {
    "marka_adi": "Herbalife",
-   "kategori": "İçecek",
+   "kategori": "Çay",
    "kategoriler": [
-    "İçecek",
-    "Çay"
+    "Çay",
+    "İçecek"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/herbalife-2154.webp",
@@ -2815,10 +2815,10 @@
   },
   {
    "marka_adi": "Douwe Egberts",
-   "kategori": "Kahve",
+   "kategori": "Çay",
    "kategoriler": [
-    "Kahve",
-    "Çay"
+    "Çay",
+    "Kahve"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/douwe-egberts-1296.webp",
@@ -2948,11 +2948,11 @@
   },
   {
    "marka_adi": "Züber",
-   "kategori": "İçecek",
+   "kategori": "Çikolata",
    "kategoriler": [
-    "İçecek",
-    "Cips",
     "Çikolata",
+    "Cips",
+    "İçecek",
     "Kahvaltılık",
     "Sakız-Şekerleme"
    ],
@@ -3013,10 +3013,10 @@
   },
   {
    "marka_adi": "Alpella",
-   "kategori": "Kek",
+   "kategori": "Çikolata",
    "kategoriler": [
-    "Kek",
-    "Çikolata"
+    "Çikolata",
+    "Kek"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/alpella-368.webp",
@@ -3497,16 +3497,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/5star-1106"
   },
   {
-   "marka_adi": "Trü frü",
-   "kategori": "Çikolata",
-   "kategoriler": [
-    "Çikolata"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/tru-fru-1934.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/tru-fru-1934"
-  },
-  {
    "marka_adi": "Milango",
    "kategori": "Çikolata",
    "kategoriler": [
@@ -3515,6 +3505,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/milango-3131.webp",
    "kanit_url": "https://boykotdedektifi.com/b/milango-3131"
+  },
+  {
+   "marka_adi": "Trü frü",
+   "kategori": "Çikolata",
+   "kategoriler": [
+    "Çikolata"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/tru-fru-1934.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/tru-fru-1934"
   },
   {
    "marka_adi": "Kinder Maxi King",
@@ -3779,11 +3779,11 @@
   },
   {
    "marka_adi": "Max Brenner",
-   "kategori": "Kahve",
+   "kategori": "Çikolata",
    "kategoriler": [
-    "Kahve",
+    "Çikolata",
     "İşletme",
-    "Çikolata"
+    "Kahve"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/max-brenner-3005.webp",
@@ -3791,12 +3791,12 @@
   },
   {
    "marka_adi": "Gratis",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
+    "Cilt Bakımı",
     "İşletme",
     "Kişisel Bakım-Diğer",
-    "Cilt Bakımı"
+    "Kozmetik"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/gratis-2241.webp",
@@ -3835,10 +3835,10 @@
   },
   {
    "marka_adi": "Arko Krem",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/arko-krem-965.webp",
@@ -3846,10 +3846,10 @@
   },
   {
    "marka_adi": "Avon",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/avon-2301.webp",
@@ -3857,12 +3857,12 @@
   },
   {
    "marka_adi": "Neutrogena",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
-    "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Kişisel Bakım-Diğer",
+    "Parfüm-Koku Spreyleri",
+    "Sabun"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/neutrogena-819.webp",
@@ -3870,11 +3870,11 @@
   },
   {
    "marka_adi": "Sephora",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
+    "Cilt Bakımı",
     "İşletme",
-    "Cilt Bakımı"
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/sephora.webp",
@@ -3903,10 +3903,10 @@
   },
   {
    "marka_adi": "KIKO Milano",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/kiko-milano-2046.webp",
@@ -3954,10 +3954,10 @@
   },
   {
    "marka_adi": "Missha",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/missha-2368.webp",
@@ -3986,11 +3986,11 @@
   },
   {
    "marka_adi": "Loreal Paris",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
+    "Kişisel Bakım-Diğer",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri",
     "Saç Bakımı"
    ],
@@ -4023,8 +4023,8 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Saç Bakımı",
-    "Sabun"
+    "Sabun",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/le-petit-marseillais-824.webp",
@@ -4046,8 +4046,8 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Sabun"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/protex-1739.webp",
@@ -4055,10 +4055,10 @@
   },
   {
    "marka_adi": "Lancome",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -4087,11 +4087,11 @@
   },
   {
    "marka_adi": "Clinique",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
+    "Kişisel Bakım-Diğer",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -4110,10 +4110,10 @@
   },
   {
    "marka_adi": "Estee Lauder",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/estee-lauder-851.webp",
@@ -4131,10 +4131,10 @@
   },
   {
    "marka_adi": "Wefood",
-   "kategori": "Sağlık",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Sağlık",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Sağlık"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/wefood-2386.webp",
@@ -4142,10 +4142,10 @@
   },
   {
    "marka_adi": "Fenty Beauty by Rihanna",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/fenty-beauty-by-rihanna-214.webp",
@@ -4153,12 +4153,12 @@
   },
   {
    "marka_adi": "The Body Shop",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
-    "Saç Bakımı",
-    "Parfüm-Koku Spreyleri"
+    "Kozmetik",
+    "Parfüm-Koku Spreyleri",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/the-body-shop-1946.webp",
@@ -4177,18 +4177,18 @@
   },
   {
    "marka_adi": "Unilever",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Temizlik-Diğer",
-    "Şirket",
     "Cilt Bakımı",
     "Deterjan",
     "Diş Bakımı",
     "Dondurma",
     "Kişisel Bakım-Diğer",
+    "Kozmetik",
     "Saç Bakımı",
+    "Şirket",
     "Temel Gıda",
+    "Temizlik-Diğer",
     "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
@@ -4217,11 +4217,11 @@
   },
   {
    "marka_adi": "Luis Bien",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
     "Diş Bakımı",
+    "Kişisel Bakım-Diğer",
     "Saç Bakımı"
    ],
    "boykot_durumu": "Uygun",
@@ -4311,12 +4311,12 @@
   },
   {
    "marka_adi": "Aveda",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
-    "Saç Bakımı",
-    "Parfüm-Koku Spreyleri"
+    "Kozmetik",
+    "Parfüm-Koku Spreyleri",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/aveda-883.webp",
@@ -4334,10 +4334,10 @@
   },
   {
    "marka_adi": "Labello",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/labello-1574.webp",
@@ -4359,8 +4359,8 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Sabun"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/sabon-864.webp",
@@ -4368,10 +4368,10 @@
   },
   {
    "marka_adi": "Sante",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
@@ -4383,12 +4383,23 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Saç Bakımı",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/aesop-220.webp",
    "kanit_url": "https://boykotdedektifi.com/b/aesop-220"
+  },
+  {
+   "marka_adi": "Dr. Jart+",
+   "kategori": "Cilt Bakımı",
+   "kategoriler": [
+    "Cilt Bakımı",
+    "Kozmetik"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://media.elcompanies.com/images/e/estee-lauder-companies/universal/our-brands/dr-jart-plus/drjart-logo-tagline-black.png?h=834&iar=0&w=2281",
+   "kanit_url": "https://boykotdedektifi.com/b/dr-jart-887"
   },
   {
    "marka_adi": "Dermalogica",
@@ -4399,17 +4410,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/dermalogica.webp",
    "kanit_url": "https://boykotdedektifi.com/b/dermalogica-1314"
-  },
-  {
-   "marka_adi": "Dr. Jart+",
-   "kategori": "Kozmetik",
-   "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://media.elcompanies.com/images/e/estee-lauder-companies/universal/our-brands/dr-jart-plus/drjart-logo-tagline-black.png?h=834&iar=0&w=2281",
-   "kanit_url": "https://boykotdedektifi.com/b/dr-jart-887"
   },
   {
    "marka_adi": "Loreal Kiehls",
@@ -4424,10 +4424,10 @@
   },
   {
    "marka_adi": "Weleda",
-   "kategori": "Sağlık",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Sağlık",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Sağlık"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/weleda-1981.webp",
@@ -4456,11 +4456,11 @@
   },
   {
    "marka_adi": "Akzer",
-   "kategori": "İçecek",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
+    "Cilt Bakımı",
     "İçecek",
-    "Kahvaltılık",
-    "Cilt Bakımı"
+    "Kahvaltılık"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/akzer-981.webp",
@@ -4468,10 +4468,10 @@
   },
   {
    "marka_adi": "Tena",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/tena-1918.webp",
@@ -4489,10 +4489,10 @@
   },
   {
    "marka_adi": "Refy",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Saç Bakımı"
    ],
    "boykot_durumu": "Uygun",
@@ -4531,10 +4531,10 @@
   },
   {
    "marka_adi": "Clara Vital",
-   "kategori": "Sağlık",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Sağlık",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Sağlık"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/clara-vital-1264.webp",
@@ -4542,10 +4542,10 @@
   },
   {
    "marka_adi": "Helena Rubinstein",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/helena-rubinstein-908.webp",
@@ -4583,10 +4583,10 @@
   },
   {
    "marka_adi": "Careline",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Saç Bakımı"
    ],
    "boykot_durumu": "Uygun",
@@ -4609,8 +4609,8 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Sabun"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/sanex-1812.webp",
@@ -4639,12 +4639,12 @@
   },
   {
    "marka_adi": "Fenjal",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
-    "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Kişisel Bakım-Diğer",
+    "Parfüm-Koku Spreyleri",
+    "Sabun"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/fenjal-1370.webp",
@@ -4652,10 +4652,10 @@
   },
   {
    "marka_adi": "cream co",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/cream-co-3364.webp",
@@ -4677,8 +4677,8 @@
    "kategori": "Cilt Bakımı",
    "kategoriler": [
     "Cilt Bakımı",
-    "Saç Bakımı",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/authentic-bc-2065.webp",
@@ -4686,10 +4686,10 @@
   },
   {
    "marka_adi": "EOS",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/eos-1360.webp",
@@ -4727,10 +4727,10 @@
   },
   {
    "marka_adi": "Guerlain",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -4769,10 +4769,10 @@
   },
   {
    "marka_adi": "Logona",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
@@ -4861,10 +4861,10 @@
   },
   {
    "marka_adi": "Herborist",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/herborist-2145.webp",
@@ -4891,6 +4891,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/skin-gard-1877"
   },
   {
+   "marka_adi": "Dr. C Tuna",
+   "kategori": "Cilt Bakımı",
+   "kategoriler": [
+    "Cilt Bakımı"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/dr-c-tuna-2644.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/dr-c-tuna-2644"
+  },
+  {
    "marka_adi": "HC Care",
    "kategori": "Cilt Bakımı",
    "kategoriler": [
@@ -4900,16 +4910,6 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/hc-care-2626.webp",
    "kanit_url": "https://boykotdedektifi.com/b/hc-care-2626"
-  },
-  {
-   "marka_adi": "Dr. C Tuna",
-   "kategori": "Cilt Bakımı",
-   "kategoriler": [
-    "Cilt Bakımı"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/dr-c-tuna-2644.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/dr-c-tuna-2644"
   },
   {
    "marka_adi": "Niod",
@@ -4923,11 +4923,11 @@
   },
   {
    "marka_adi": "Harrem",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
     "Kolonya",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Uygun",
@@ -4936,11 +4936,11 @@
   },
   {
    "marka_adi": "Lush",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Cilt Bakımı",
     "Diş Bakımı",
+    "Kişisel Bakım-Diğer",
     "Sabun",
     "Saç Bakımı"
    ],
@@ -4950,10 +4950,10 @@
   },
   {
    "marka_adi": "Guerlian",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
     "Cilt Bakımı",
+    "Kozmetik",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -4973,10 +4973,10 @@
   },
   {
    "marka_adi": "Golden Rose",
-   "kategori": "Kozmetik",
+   "kategori": "Cilt Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Cilt Bakımı"
+    "Cilt Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/golden-rose-4160.webp",
@@ -5085,10 +5085,10 @@
   },
   {
    "marka_adi": "Fritolay",
-   "kategori": "Şirket",
+   "kategori": "Cips",
    "kategoriler": [
-    "Şirket",
-    "Cips"
+    "Cips",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/fritolay-362.webp",
@@ -5357,10 +5357,10 @@
   },
   {
    "marka_adi": "Mintax",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Deterjan",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Deterjan"
+    "Deterjan",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/mintax-560.webp",
@@ -5598,10 +5598,10 @@
   },
   {
    "marka_adi": "Ominio Bianco",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Deterjan",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Deterjan"
+    "Deterjan",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/ominio-bianco-1679.webp",
@@ -5691,10 +5691,10 @@
   },
   {
    "marka_adi": "Dato",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Deterjan",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Deterjan"
+    "Deterjan",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dato-1303.webp",
@@ -5712,10 +5712,10 @@
   },
   {
    "marka_adi": "Dosia",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Deterjan",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Deterjan"
+    "Deterjan",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dosia-1309.webp",
@@ -5776,8 +5776,8 @@
    "kategori": "Diş Bakımı",
    "kategoriler": [
     "Diş Bakımı",
-    "Sabun",
-    "Kolonya"
+    "Kolonya",
+    "Sabun"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/eyup-sabri-tuncer-562.webp",
@@ -5855,10 +5855,10 @@
   },
   {
    "marka_adi": "Farmasi",
-   "kategori": "Kozmetik",
+   "kategori": "Diş Bakımı",
    "kategoriler": [
-    "Kozmetik",
-    "Diş Bakımı"
+    "Diş Bakımı",
+    "Kozmetik"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/farmasi-2163.webp",
@@ -5889,8 +5889,8 @@
    "kategori": "Diş Bakımı",
    "kategoriler": [
     "Diş Bakımı",
-    "Saç Bakımı",
-    "Sabun"
+    "Sabun",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/stop_the_water.webp",
@@ -5898,10 +5898,10 @@
   },
   {
    "marka_adi": "Paradontax",
-   "kategori": "Sağlık",
+   "kategori": "Diş Bakımı",
    "kategoriler": [
-    "Sağlık",
-    "Diş Bakımı"
+    "Diş Bakımı",
+    "Sağlık"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/paradontax-2762.webp",
@@ -6489,10 +6489,10 @@
   },
   {
    "marka_adi": "Media Markt",
-   "kategori": "İşletme",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "İşletme",
-    "E-ticaret"
+    "E-ticaret",
+    "İşletme"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/media-markt-1605.webp",
@@ -6510,11 +6510,11 @@
   },
   {
    "marka_adi": "Boyner",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "E-ticaret",
    "kategoriler": [
+    "E-ticaret",
     "Giyim-Tekstil",
-    "İşletme",
-    "E-ticaret"
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/boyner-2270.webp",
@@ -6542,10 +6542,10 @@
   },
   {
    "marka_adi": "Teknosa",
-   "kategori": "İşletme",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "İşletme",
-    "E-ticaret"
+    "E-ticaret",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/teknosa-2274.webp",
@@ -6583,10 +6583,10 @@
   },
   {
    "marka_adi": "Shein",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "E-ticaret"
+    "E-ticaret",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/shein-2138.webp",
@@ -6624,11 +6624,11 @@
   },
   {
    "marka_adi": "Bath Body Works",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "E-ticaret",
     "Ev Ürünleri",
+    "Kişisel Bakım-Diğer",
     "Parfüm-Koku Spreyleri",
     "Sabun"
    ],
@@ -6678,10 +6678,10 @@
   },
   {
    "marka_adi": "Zalando",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "E-ticaret"
+    "E-ticaret",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/zalando-2008.webp",
@@ -6689,10 +6689,10 @@
   },
   {
    "marka_adi": "OTTO Group",
-   "kategori": "Şirket",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Şirket",
-    "E-ticaret"
+    "E-ticaret",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/otto_group.webp",
@@ -6720,11 +6720,11 @@
   },
   {
    "marka_adi": "Armağan Giyim",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "E-ticaret",
    "kategoriler": [
+    "E-ticaret",
     "Giyim-Tekstil",
-    "İşletme",
-    "E-ticaret"
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/armagan-giyim-964.webp",
@@ -6752,10 +6752,10 @@
   },
   {
    "marka_adi": "Douglas",
-   "kategori": "Kozmetik",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Kozmetik",
-    "E-ticaret"
+    "E-ticaret",
+    "Kozmetik"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/douglas-1295.webp",
@@ -6823,10 +6823,10 @@
   },
   {
    "marka_adi": "Baytek",
-   "kategori": "İşletme",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "İşletme",
-    "E-ticaret"
+    "E-ticaret",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/baytek-1003.webp",
@@ -6894,10 +6894,10 @@
   },
   {
    "marka_adi": "Limango",
-   "kategori": "İşletme",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "İşletme",
-    "E-ticaret"
+    "E-ticaret",
+    "İşletme"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/limango-1555.webp",
@@ -6985,10 +6985,10 @@
   },
   {
    "marka_adi": "Curvissa",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "E-ticaret"
+    "E-ticaret",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/curvissa-1268.webp",
@@ -7148,10 +7148,10 @@
   },
   {
    "marka_adi": "Vatan",
-   "kategori": "İşletme",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "İşletme",
-    "E-ticaret"
+    "E-ticaret",
+    "İşletme"
    ],
    "boykot_durumu": "Araştırılıyor",
    "resim_url": null,
@@ -7199,10 +7199,10 @@
   },
   {
    "marka_adi": "Supplementler.com",
-   "kategori": "Sağlık",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Sağlık",
-    "E-ticaret"
+    "E-ticaret",
+    "Sağlık"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/supplementler-com-4158.webp",
@@ -7210,10 +7210,10 @@
   },
   {
    "marka_adi": "Vitaminler.com",
-   "kategori": "Sağlık",
+   "kategori": "E-ticaret",
    "kategoriler": [
-    "Sağlık",
-    "E-ticaret"
+    "E-ticaret",
+    "Sağlık"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/vitaminler-com-4157.webp",
@@ -7393,10 +7393,10 @@
   },
   {
    "marka_adi": "Babolat",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Eğlence",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Eğlence"
+    "Eğlence",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/babolat-3319.webp",
@@ -7455,11 +7455,11 @@
   },
   {
    "marka_adi": "Tchibo",
-   "kategori": "Kahve",
+   "kategori": "Elektrikli Ev Aletleri",
    "kategoriler": [
-    "Kahve",
+    "Elektrikli Ev Aletleri",
     "Giyim-Tekstil",
-    "Elektrikli Ev Aletleri"
+    "Kahve"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/tchibo-125.webp",
@@ -7612,10 +7612,10 @@
   },
   {
    "marka_adi": "Sinbo",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Elektrikli Ev Aletleri",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
     "Elektrikli Ev Aletleri",
+    "Kişisel Bakım-Diğer",
     "Mutfak Eşyaları"
    ],
    "boykot_durumu": "Uygun",
@@ -7767,10 +7767,10 @@
   },
   {
    "marka_adi": "Sunny",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Elektrikli Ev Aletleri",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/sunny-3047.webp",
@@ -7869,10 +7869,10 @@
   },
   {
    "marka_adi": "Calor",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Elektrikli Ev Aletleri",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/calor-1246.webp",
@@ -7880,10 +7880,10 @@
   },
   {
    "marka_adi": "Robx",
-   "kategori": "Kişisel Bakım-Diğer",
+   "kategori": "Elektrikli Ev Aletleri",
    "kategoriler": [
-    "Kişisel Bakım-Diğer",
-    "Elektrikli Ev Aletleri"
+    "Elektrikli Ev Aletleri",
+    "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/robx-3367.webp",
@@ -8061,10 +8061,10 @@
   },
   {
    "marka_adi": "The Vegetarian Butcher",
-   "kategori": "Temel Gıda",
+   "kategori": "Et ve Ürünleri",
    "kategoriler": [
-    "Temel Gıda",
-    "Et ve Ürünleri"
+    "Et ve Ürünleri",
+    "Temel Gıda"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/the-vegetarian-butcher-1945.webp",
@@ -8136,8 +8136,8 @@
    "kategori": "Ev Ürünleri",
    "kategoriler": [
     "Ev Ürünleri",
-    "Mutfak Eşyaları",
-    "Mobilya"
+    "Mobilya",
+    "Mutfak Eşyaları"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/madame-coco-2153.webp",
@@ -8177,10 +8177,10 @@
   },
   {
    "marka_adi": "H&M",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ev Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ev Ürünleri"
+    "Ev Ürünleri",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/h-m-72.webp",
@@ -8202,8 +8202,8 @@
    "kategori": "Ev Ürünleri",
    "kategoriler": [
     "Ev Ürünleri",
-    "Yüzey Temizliği",
-    "Mutfak Eşyaları"
+    "Mutfak Eşyaları",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/parex-2032.webp",
@@ -8211,10 +8211,10 @@
   },
   {
    "marka_adi": "Nautica",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ev Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Ev Ürünleri",
+    "Giyim-Tekstil",
     "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Boykot",
@@ -8305,10 +8305,10 @@
   },
   {
    "marka_adi": "Helline",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ev Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ev Ürünleri"
+    "Ev Ürünleri",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/helline-1454.webp",
@@ -8327,10 +8327,10 @@
   },
   {
    "marka_adi": "Manufactum",
-   "kategori": "İşletme",
+   "kategori": "Ev Ürünleri",
    "kategoriler": [
-    "İşletme",
-    "Ev Ürünleri"
+    "Ev Ürünleri",
+    "İşletme"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/manufactum-1649.webp",
@@ -8413,10 +8413,10 @@
   },
   {
    "marka_adi": "COS",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Ev Ürünleri",
    "kategoriler": [
-    "Giyim-Tekstil",
-    "Ev Ürünleri"
+    "Ev Ürünleri",
+    "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/cos-3164.webp",
@@ -9105,10 +9105,10 @@
   },
   {
    "marka_adi": "Bvlgari",
-   "kategori": "Kozmetik",
+   "kategori": "Finans",
    "kategoriler": [
-    "Kozmetik",
-    "Finans"
+    "Finans",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/bvlgari-1164.webp",
@@ -9215,6 +9215,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/deloitte-284"
   },
   {
+   "marka_adi": "Zorlu Faktoring",
+   "kategori": "Finans",
+   "kategoriler": [
+    "Finans"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/zorlu-faktoring-2022.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/zorlu-faktoring-2022"
+  },
+  {
    "marka_adi": "Deutsche Bank",
    "kategori": "Finans",
    "kategoriler": [
@@ -9233,16 +9243,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/citibank-288.webp",
    "kanit_url": "https://boykotdedektifi.com/b/citibank-288"
-  },
-  {
-   "marka_adi": "Zorlu Faktoring",
-   "kategori": "Finans",
-   "kategoriler": [
-    "Finans"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/zorlu-faktoring-2022.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/zorlu-faktoring-2022"
   },
   {
    "marka_adi": "Wellsfargo",
@@ -9325,16 +9325,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/companian-fund-300"
   },
   {
-   "marka_adi": "W&W Gruppe",
-   "kategori": "Finans",
-   "kategoriler": [
-    "Finans"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/w-w-gruppe-1997.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/w-w-gruppe-1997"
-  },
-  {
    "marka_adi": "Garnati BBVA",
    "kategori": "Finans",
    "kategoriler": [
@@ -9343,6 +9333,16 @@
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/garnati-bbva-2911.webp",
    "kanit_url": "https://boykotdedektifi.com/b/garnati-bbva-2911"
+  },
+  {
+   "marka_adi": "W&W Gruppe",
+   "kategori": "Finans",
+   "kategoriler": [
+    "Finans"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/w-w-gruppe-1997.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/w-w-gruppe-1997"
   },
   {
    "marka_adi": "Coldwell Banker",
@@ -9365,16 +9365,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/aareal-1070"
   },
   {
-   "marka_adi": "Bayern LB",
-   "kategori": "Finans",
-   "kategoriler": [
-    "Finans"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/bayern-lb-1133.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/bayern-lb-1133"
-  },
-  {
    "marka_adi": "QNB",
    "kategori": "Finans",
    "kategoriler": [
@@ -9383,6 +9373,16 @@
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/qnb-3161.webp",
    "kanit_url": "https://boykotdedektifi.com/b/qnb-3161"
+  },
+  {
+   "marka_adi": "Bayern LB",
+   "kategori": "Finans",
+   "kategoriler": [
+    "Finans"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/bayern-lb-1133.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/bayern-lb-1133"
   },
   {
    "marka_adi": "Hanseatic Bank",
@@ -9437,10 +9437,10 @@
   },
   {
    "marka_adi": "Tıffany&co.",
-   "kategori": "Giyim-Tekstil",
+   "kategori": "Finans",
    "kategoriler": [
-    "Giyim-Tekstil",
     "Finans",
+    "Giyim-Tekstil",
     "Kişisel Bakım-Diğer"
    ],
    "boykot_durumu": "Boykot",
@@ -9480,10 +9480,10 @@
   },
   {
    "marka_adi": "Uludağ İçecek",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/uludag-icecek-225.webp",
@@ -9571,10 +9571,10 @@
   },
   {
    "marka_adi": "Meysu",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/meysu-674.webp",
@@ -9582,10 +9582,10 @@
   },
   {
    "marka_adi": "Beypazarı",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/beypazari-227.webp",
@@ -9603,10 +9603,10 @@
   },
   {
    "marka_adi": "Sarıyer İçecek",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/sariyer-icecek-2493.webp",
@@ -9654,10 +9654,10 @@
   },
   {
    "marka_adi": "Kızılay Maden Suyu",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand3/Kizilay-Maden-Suyu-2835.png",
@@ -9675,10 +9675,10 @@
   },
   {
    "marka_adi": "Freşa",
-   "kategori": "İçecek",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "İçecek",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "İçecek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/fresa-3157.webp",
@@ -9856,10 +9856,10 @@
   },
   {
    "marka_adi": "Lurisia",
-   "kategori": "Su",
+   "kategori": "Gazlı İçecekler",
    "kategoriler": [
-    "Su",
-    "Gazlı İçecekler"
+    "Gazlı İçecekler",
+    "Su"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/lurisia.webp",
@@ -10103,8 +10103,8 @@
    "kategori": "Giyim-Tekstil",
    "kategoriler": [
     "Giyim-Tekstil",
-    "Kozmetik",
-    "İşletme"
+    "İşletme",
+    "Kozmetik"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/victoria-s-secret-98.webp",
@@ -10116,9 +10116,9 @@
    "kategoriler": [
     "Giyim-Tekstil",
     "Kozmetik",
-    "Parfüm-Koku Spreyleri",
     "Mobilya",
-    "Mutfak Eşyaları"
+    "Mutfak Eşyaları",
+    "Parfüm-Koku Spreyleri"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/giorgio-armani-106.webp",
@@ -10519,16 +10519,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/ay-yildiz-949"
   },
   {
-   "marka_adi": "Nako İplik",
-   "kategori": "Giyim-Tekstil",
-   "kategoriler": [
-    "Giyim-Tekstil"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/nako-iplik-2164.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/nako-iplik-2164"
-  },
-  {
    "marka_adi": "Coach",
    "kategori": "Giyim-Tekstil",
    "kategoriler": [
@@ -10538,6 +10528,16 @@
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/coach-2830.webp",
    "kanit_url": "https://boykotdedektifi.com/b/coach-2830"
+  },
+  {
+   "marka_adi": "Nako İplik",
+   "kategori": "Giyim-Tekstil",
+   "kategoriler": [
+    "Giyim-Tekstil"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/nako-iplik-2164.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/nako-iplik-2164"
   },
   {
    "marka_adi": "Kenzo",
@@ -10787,16 +10787,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/tag-heuer-1910"
   },
   {
-   "marka_adi": "Honigman",
-   "kategori": "Giyim-Tekstil",
-   "kategoriler": [
-    "Giyim-Tekstil"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/honigman-123.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/honigman-123"
-  },
-  {
    "marka_adi": "Barbour",
    "kategori": "Giyim-Tekstil",
    "kategoriler": [
@@ -10805,6 +10795,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/barbour-2909.webp",
    "kanit_url": "https://boykotdedektifi.com/b/barbour-2909"
+  },
+  {
+   "marka_adi": "Honigman",
+   "kategori": "Giyim-Tekstil",
+   "kategoriler": [
+    "Giyim-Tekstil"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/honigman-123.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/honigman-123"
   },
   {
    "marka_adi": "Maison Margiela",
@@ -11111,16 +11111,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/5-11-tactical-2668"
   },
   {
-   "marka_adi": "& Other Stories",
-   "kategori": "Giyim-Tekstil",
-   "kategoriler": [
-    "Giyim-Tekstil"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/other-stories-2693.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/other-stories-2693"
-  },
-  {
    "marka_adi": "Kate spade",
    "kategori": "Giyim-Tekstil",
    "kategoriler": [
@@ -11133,14 +11123,14 @@
    "kanit_url": "https://boykotdedektifi.com/b/kate-spade-2931"
   },
   {
-   "marka_adi": "Kipling",
+   "marka_adi": "& Other Stories",
    "kategori": "Giyim-Tekstil",
    "kategoriler": [
     "Giyim-Tekstil"
    ],
    "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/kipling-2749.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/kipling-2749"
+   "resim_url": "https://boykotservisi.com/uploads/brands/other-stories-2693.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/other-stories-2693"
   },
   {
    "marka_adi": "Dickies",
@@ -11151,6 +11141,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dickies-2751.webp",
    "kanit_url": "https://boykotdedektifi.com/b/dickies-2751"
+  },
+  {
+   "marka_adi": "Kipling",
+   "kategori": "Giyim-Tekstil",
+   "kategoriler": [
+    "Giyim-Tekstil"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/kipling-2749.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/kipling-2749"
   },
   {
    "marka_adi": "Napapijri",
@@ -11354,16 +11354,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/fuyi-1385"
   },
   {
-   "marka_adi": "Autan",
-   "kategori": "Haşere İlacı",
-   "kategoriler": [
-    "Haşere İlacı"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/autan-1098.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/autan-1098"
-  },
-  {
    "marka_adi": "Baygon",
    "kategori": "Haşere İlacı",
    "kategoriler": [
@@ -11372,6 +11362,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/baygon-1134.webp",
    "kanit_url": "https://boykotdedektifi.com/b/baygon-1134"
+  },
+  {
+   "marka_adi": "Autan",
+   "kategori": "Haşere İlacı",
+   "kategoriler": [
+    "Haşere İlacı"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/autan-1098.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/autan-1098"
   },
   {
    "marka_adi": "Aerogard",
@@ -11755,16 +11755,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/sincerely-nuts-2395"
   },
   {
-   "marka_adi": "Deek Dates",
-   "kategori": "Hurma",
-   "kategoriler": [
-    "Hurma"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotdedektifi.com/assets/images/logo/drawable/deek_dates.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/deek-dates-2432"
-  },
-  {
    "marka_adi": "Sayınlar Global - Al tamr",
    "kategori": "Hurma",
    "kategoriler": [
@@ -11773,6 +11763,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/sayinlar-global-al-tamr-2534.webp",
    "kanit_url": "https://boykotdedektifi.com/b/sayinlar-global-al-tamr-2534"
+  },
+  {
+   "marka_adi": "Deek Dates",
+   "kategori": "Hurma",
+   "kategoriler": [
+    "Hurma"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotdedektifi.com/assets/images/logo/drawable/deek_dates.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/deek-dates-2432"
   },
   {
    "marka_adi": "Yaqout",
@@ -11866,16 +11866,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/food-to-live-2398"
   },
   {
-   "marka_adi": "Sedra Dates",
-   "kategori": "Hurma",
-   "kategoriler": [
-    "Hurma"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/sedra-dates-2424.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/sedra-dates-2424"
-  },
-  {
    "marka_adi": "Qitaf",
    "kategori": "Hurma",
    "kategoriler": [
@@ -11884,6 +11874,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/drawable/qittaf.webp",
    "kanit_url": "https://boykotdedektifi.com/b/qitaf-2419"
+  },
+  {
+   "marka_adi": "Sedra Dates",
+   "kategori": "Hurma",
+   "kategoriler": [
+    "Hurma"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/sedra-dates-2424.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/sedra-dates-2424"
   },
   {
    "marka_adi": "Awqaf Farms",
@@ -12682,10 +12682,10 @@
   },
   {
    "marka_adi": "Bauhaus",
-   "kategori": "İşletme",
+   "kategori": "İnşaat-Tesisat",
    "kategoriler": [
-    "İşletme",
-    "İnşaat-Tesisat"
+    "İnşaat-Tesisat",
+    "İşletme"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/bauhaus-2253.webp",
@@ -12783,10 +12783,10 @@
   },
   {
    "marka_adi": "Enka",
-   "kategori": "Şirket",
+   "kategori": "İnşaat-Tesisat",
    "kategoriler": [
-    "Şirket",
-    "İnşaat-Tesisat"
+    "İnşaat-Tesisat",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/enka-1359.webp",
@@ -12874,16 +12874,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/fixpoint-2476"
   },
   {
-   "marka_adi": "Hitachi",
-   "kategori": "İnşaat-Tesisat",
-   "kategoriler": [
-    "İnşaat-Tesisat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/hitachi-2335.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/hitachi-2335"
-  },
-  {
    "marka_adi": "Goldmaster",
    "kategori": "İnşaat-Tesisat",
    "kategoriler": [
@@ -12893,6 +12883,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/goldmaster-2490.webp",
    "kanit_url": "https://boykotdedektifi.com/b/goldmaster-2490"
+  },
+  {
+   "marka_adi": "Hitachi",
+   "kategori": "İnşaat-Tesisat",
+   "kategoriler": [
+    "İnşaat-Tesisat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/hitachi-2335.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/hitachi-2335"
   },
   {
    "marka_adi": "Akfix",
@@ -13175,6 +13175,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/chint-2328"
   },
   {
+   "marka_adi": "Lamptime",
+   "kategori": "İnşaat-Tesisat",
+   "kategoriler": [
+    "İnşaat-Tesisat"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/lamptime-2341.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/lamptime-2341"
+  },
+  {
    "marka_adi": "Seramiksan",
    "kategori": "İnşaat-Tesisat",
    "kategoriler": [
@@ -13184,16 +13194,6 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/seramiksan-2349.webp",
    "kanit_url": "https://boykotdedektifi.com/b/seramiksan-2349"
-  },
-  {
-   "marka_adi": "Lamptime",
-   "kategori": "İnşaat-Tesisat",
-   "kategoriler": [
-    "İnşaat-Tesisat"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/lamptime-2341.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/lamptime-2341"
   },
   {
    "marka_adi": "Kone",
@@ -13277,10 +13277,10 @@
   },
   {
    "marka_adi": "Zorlu Gayrimenkul",
-   "kategori": "Şirket",
+   "kategori": "İnşaat-Tesisat",
    "kategoriler": [
-    "Şirket",
-    "İnşaat-Tesisat"
+    "İnşaat-Tesisat",
+    "Şirket"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/zorlu-gayrimenkul-2021.webp",
@@ -13317,16 +13317,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/drano-1298"
   },
   {
-   "marka_adi": "Otis",
-   "kategori": "İnşaat-Tesisat",
-   "kategoriler": [
-    "İnşaat-Tesisat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/otis-2201.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/otis-2201"
-  },
-  {
    "marka_adi": "Onaptan",
    "kategori": "İnşaat-Tesisat",
    "kategoriler": [
@@ -13335,6 +13325,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/onaptan-2188.webp",
    "kanit_url": "https://boykotdedektifi.com/b/onaptan-2188"
+  },
+  {
+   "marka_adi": "Otis",
+   "kategori": "İnşaat-Tesisat",
+   "kategoriler": [
+    "İnşaat-Tesisat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/otis-2201.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/otis-2201"
   },
   {
    "marka_adi": "Mono Electric",
@@ -13477,16 +13477,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/daxom-2218"
   },
   {
-   "marka_adi": "Yalteks",
-   "kategori": "İnşaat-Tesisat",
-   "kategoriler": [
-    "İnşaat-Tesisat"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/yalteks-2320.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/yalteks-2320"
-  },
-  {
    "marka_adi": "Bianca",
    "kategori": "İnşaat-Tesisat",
    "kategoriler": [
@@ -13495,6 +13485,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/bianca-2847.webp",
    "kanit_url": "https://boykotdedektifi.com/b/bianca-2847"
+  },
+  {
+   "marka_adi": "Yalteks",
+   "kategori": "İnşaat-Tesisat",
+   "kategoriler": [
+    "İnşaat-Tesisat"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/yalteks-2320.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/yalteks-2320"
   },
   {
    "marka_adi": "Brotje",
@@ -13558,10 +13558,10 @@
   },
   {
    "marka_adi": "Alarko",
-   "kategori": "Şirket",
+   "kategori": "İnşaat-Tesisat",
    "kategoriler": [
-    "Şirket",
-    "İnşaat-Tesisat"
+    "İnşaat-Tesisat",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/alarko-2826.webp",
@@ -13639,10 +13639,10 @@
   },
   {
    "marka_adi": "Ufo",
-   "kategori": "Kırtasiye",
+   "kategori": "İnşaat-Tesisat",
    "kategoriler": [
-    "Kırtasiye",
-    "İnşaat-Tesisat"
+    "İnşaat-Tesisat",
+    "Kırtasiye"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/ufo-4144.webp",
@@ -13660,10 +13660,10 @@
   },
   {
    "marka_adi": "Kahve Dünyası",
-   "kategori": "Kahve",
+   "kategori": "İşletme",
    "kategoriler": [
-    "Kahve",
-    "İşletme"
+    "İşletme",
+    "Kahve"
    ],
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/kahve-dunyasi-31.webp",
@@ -13761,10 +13761,10 @@
   },
   {
    "marka_adi": "Starbucks",
-   "kategori": "Kahve",
+   "kategori": "İşletme",
    "kategoriler": [
-    "Kahve",
-    "İşletme"
+    "İşletme",
+    "Kahve"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/starbucks-25.webp",
@@ -13772,10 +13772,10 @@
   },
   {
    "marka_adi": "Coffy",
-   "kategori": "Kahve",
+   "kategori": "İşletme",
    "kategoriler": [
-    "Kahve",
-    "İşletme"
+    "İşletme",
+    "Kahve"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/coffy-128.webp",
@@ -13783,10 +13783,10 @@
   },
   {
    "marka_adi": "Caffe Nero",
-   "kategori": "Kahve",
+   "kategori": "İşletme",
    "kategoriler": [
-    "Kahve",
-    "İşletme"
+    "İşletme",
+    "Kahve"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/caffe-nero-127.webp",
@@ -14108,10 +14108,10 @@
   },
   {
    "marka_adi": "Bipa",
-   "kategori": "Kozmetik",
+   "kategori": "İşletme",
    "kategoriler": [
-    "Kozmetik",
-    "İşletme"
+    "İşletme",
+    "Kozmetik"
    ],
    "boykot_durumu": "Ahlaken Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/bipa-1152.webp",
@@ -14268,16 +14268,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/sirff-et-2262"
   },
   {
-   "marka_adi": "Heine",
-   "kategori": "İşletme",
-   "kategoriler": [
-    "İşletme"
-   ],
-   "boykot_durumu": "İkincil Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/heine-1431.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/heine-1431"
-  },
-  {
    "marka_adi": "Usta Pideci",
    "kategori": "İşletme",
    "kategoriler": [
@@ -14286,6 +14276,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/usta-pideci-4142.webp",
    "kanit_url": "https://boykotdedektifi.com/b/usta-pideci-4142"
+  },
+  {
+   "marka_adi": "Heine",
+   "kategori": "İşletme",
+   "kategoriler": [
+    "İşletme"
+   ],
+   "boykot_durumu": "İkincil Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/heine-1431.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/heine-1431"
   },
   {
    "marka_adi": "HD Döner",
@@ -14634,10 +14634,10 @@
   },
   {
    "marka_adi": "Fiskobirlik",
-   "kategori": "Yemiş-Çekirdek",
+   "kategori": "Kahvaltılık",
    "kategoriler": [
-    "Yemiş-Çekirdek",
-    "Kahvaltılık"
+    "Kahvaltılık",
+    "Yemiş-Çekirdek"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/fiskobirlik-2609.webp",
@@ -15056,16 +15056,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/pilao-1760"
   },
   {
-   "marka_adi": "Moccona",
-   "kategori": "Kahve",
-   "kategoriler": [
-    "Kahve"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/moccona-1639.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/moccona-1639"
-  },
-  {
    "marka_adi": "Soulmate",
    "kategori": "Kahve",
    "kategoriler": [
@@ -15074,6 +15064,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/soulmate-3046.webp",
    "kanit_url": "https://boykotdedektifi.com/b/soulmate-3046"
+  },
+  {
+   "marka_adi": "Moccona",
+   "kategori": "Kahve",
+   "kategoriler": [
+    "Kahve"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/moccona-1639.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/moccona-1639"
   },
   {
    "marka_adi": "Juan Valdez Cafe",
@@ -15217,11 +15217,11 @@
   },
   {
    "marka_adi": "Duru",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Kişisel Bakım-Diğer",
    "kategoriler": [
-    "Temizlik-Diğer",
     "Kişisel Bakım-Diğer",
-    "Sabun"
+    "Sabun",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/duru-566.webp",
@@ -15780,9 +15780,9 @@
    "kategori": "Kişisel Bakım-Diğer",
    "kategoriler": [
     "Kişisel Bakım-Diğer",
-    "Saç Bakımı",
+    "Parfüm-Koku Spreyleri",
     "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/depot-1284.webp",
@@ -15963,11 +15963,11 @@
   },
   {
    "marka_adi": "Confy",
-   "kategori": "Sağlık",
+   "kategori": "Kişisel Bakım-Diğer",
    "kategoriler": [
-    "Sağlık",
     "Kişisel Bakım-Diğer",
-    "Peçete"
+    "Peçete",
+    "Sağlık"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/confy-3128.webp",
@@ -16344,16 +16344,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/bison-1184"
   },
   {
-   "marka_adi": "Pagro",
-   "kategori": "Kırtasiye",
-   "kategoriler": [
-    "Kırtasiye"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/pagro-1703.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/pagro-1703"
-  },
-  {
    "marka_adi": "serve deep",
    "kategori": "Kırtasiye",
    "kategoriler": [
@@ -16362,6 +16352,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/serve-deep-3298.webp",
    "kanit_url": "https://boykotdedektifi.com/b/serve-deep-3298"
+  },
+  {
+   "marka_adi": "Pagro",
+   "kategori": "Kırtasiye",
+   "kategoriler": [
+    "Kırtasiye"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/pagro-1703.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/pagro-1703"
   },
   {
    "marka_adi": "Papedis",
@@ -16794,16 +16794,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/benri-2913"
   },
   {
-   "marka_adi": "Cosmea",
-   "kategori": "Kozmetik",
-   "kategoriler": [
-    "Kozmetik"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/cosmea-1270.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/cosmea-1270"
-  },
-  {
    "marka_adi": "L’Occitane",
    "kategori": "Kozmetik",
    "kategoriler": [
@@ -16812,6 +16802,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/l-occitane-2993.webp",
    "kanit_url": "https://boykotdedektifi.com/b/l-occitane-2993"
+  },
+  {
+   "marka_adi": "Cosmea",
+   "kategori": "Kozmetik",
+   "kategoriler": [
+    "Kozmetik"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/cosmea-1270.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/cosmea-1270"
   },
   {
    "marka_adi": "Delilah",
@@ -16856,16 +16856,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/noxell-918"
   },
   {
-   "marka_adi": "Chantecaille",
-   "kategori": "Kozmetik",
-   "kategoriler": [
-    "Kozmetik"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/chantecaille-1243.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/chantecaille-1243"
-  },
-  {
    "marka_adi": "MARUDERM",
    "kategori": "Kozmetik",
    "kategoriler": [
@@ -16874,6 +16864,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/maruderm-3270.webp",
    "kanit_url": "https://boykotdedektifi.com/b/maruderm-3270"
+  },
+  {
+   "marka_adi": "Chantecaille",
+   "kategori": "Kozmetik",
+   "kategoriler": [
+    "Kozmetik"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/chantecaille-1243.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/chantecaille-1243"
   },
   {
    "marka_adi": "Blue Pearl",
@@ -16927,16 +16927,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/bidoze-2522"
   },
   {
-   "marka_adi": "Collistar",
-   "kategori": "Kozmetik",
-   "kategoriler": [
-    "Kozmetik"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/collistar-1222.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/collistar-1222"
-  },
-  {
    "marka_adi": "Smashbox",
    "kategori": "Kozmetik",
    "kategoriler": [
@@ -16945,6 +16935,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/smashbox.webp",
    "kanit_url": "https://boykotdedektifi.com/b/smashbox-1834"
+  },
+  {
+   "marka_adi": "Collistar",
+   "kategori": "Kozmetik",
+   "kategoriler": [
+    "Kozmetik"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/collistar-1222.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/collistar-1222"
   },
   {
    "marka_adi": "Essie",
@@ -16977,16 +16977,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/prescriptives-1731"
   },
   {
-   "marka_adi": "Ellen Betrix",
-   "kategori": "Kozmetik",
-   "kategoriler": [
-    "Kozmetik"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/ellen-betrix-1333.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/ellen-betrix-1333"
-  },
-  {
    "marka_adi": "Benefit Cosmetics",
    "kategori": "Kozmetik",
    "kategoriler": [
@@ -16995,6 +16985,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/benefit-cosmetics-2777.webp",
    "kanit_url": "https://boykotdedektifi.com/b/benefit-cosmetics-2777"
+  },
+  {
+   "marka_adi": "Ellen Betrix",
+   "kategori": "Kozmetik",
+   "kategoriler": [
+    "Kozmetik"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/ellen-betrix-1333.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/ellen-betrix-1333"
   },
   {
    "marka_adi": "Rogaine",
@@ -17310,10 +17310,10 @@
   },
   {
    "marka_adi": "Batman",
-   "kategori": "Oyuncak",
+   "kategori": "Medya",
    "kategoriler": [
-    "Oyuncak",
-    "Medya"
+    "Medya",
+    "Oyuncak"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/batman-1131.webp",
@@ -17361,10 +17361,10 @@
   },
   {
    "marka_adi": "Bloomberg",
-   "kategori": "Şirket",
+   "kategori": "Medya",
    "kategoriler": [
-    "Şirket",
-    "Medya"
+    "Medya",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/bloomberg-282.webp",
@@ -17372,10 +17372,10 @@
   },
   {
    "marka_adi": "Superman",
-   "kategori": "Oyuncak",
+   "kategori": "Medya",
    "kategoriler": [
-    "Oyuncak",
-    "Medya"
+    "Medya",
+    "Oyuncak"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/superman-1855.webp",
@@ -17422,17 +17422,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/ziffdavis-795"
   },
   {
-   "marka_adi": "Octapull",
-   "kategori": "Yazılım",
-   "kategoriler": [
-    "Yazılım",
-    "Medya"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/octapull-2223.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/octapull-2223"
-  },
-  {
    "marka_adi": "Yemek.com",
    "kategori": "Medya",
    "kategoriler": [
@@ -17441,6 +17430,17 @@
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/yemek-com-3212.webp",
    "kanit_url": "https://boykotdedektifi.com/b/yemek-com-3212"
+  },
+  {
+   "marka_adi": "Octapull",
+   "kategori": "Medya",
+   "kategoriler": [
+    "Medya",
+    "Yazılım"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/octapull-2223.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/octapull-2223"
   },
   {
    "marka_adi": "Bertelsmann",
@@ -17474,10 +17474,10 @@
   },
   {
    "marka_adi": "Panini",
-   "kategori": "Oyuncak",
+   "kategori": "Medya",
    "kategoriler": [
-    "Oyuncak",
-    "Medya"
+    "Medya",
+    "Oyuncak"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/panini-3215.webp",
@@ -17485,10 +17485,10 @@
   },
   {
    "marka_adi": "Mythos Card",
-   "kategori": "Oyuncak",
+   "kategori": "Medya",
    "kategoriler": [
-    "Oyuncak",
-    "Medya"
+    "Medya",
+    "Oyuncak"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/mythos-card-3217.webp",
@@ -17726,10 +17726,10 @@
   },
   {
    "marka_adi": "Stanley",
-   "kategori": "Termos",
+   "kategori": "Mutfak Eşyaları",
    "kategoriler": [
-    "Termos",
-    "Mutfak Eşyaları"
+    "Mutfak Eşyaları",
+    "Termos"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/stanley-2499.webp",
@@ -17867,10 +17867,10 @@
   },
   {
    "marka_adi": "Emsa",
-   "kategori": "Termos",
+   "kategori": "Mutfak Eşyaları",
    "kategoriler": [
-    "Termos",
-    "Mutfak Eşyaları"
+    "Mutfak Eşyaları",
+    "Termos"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/emsa-1344.webp",
@@ -18607,6 +18607,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/haval-2136"
   },
   {
+   "marka_adi": "Kuba",
+   "kategori": "Otomotiv",
+   "kategoriler": [
+    "Otomotiv"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/kuba-2850.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/kuba-2850"
+  },
+  {
    "marka_adi": "aprilia",
    "kategori": "Otomotiv",
    "kategoriler": [
@@ -18625,16 +18635,6 @@
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/alfa-romeo-3244.webp",
    "kanit_url": "https://boykotdedektifi.com/b/alfa-romeo-3244"
-  },
-  {
-   "marka_adi": "Kuba",
-   "kategori": "Otomotiv",
-   "kategoriler": [
-    "Otomotiv"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/kuba-2850.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/kuba-2850"
   },
   {
    "marka_adi": "Nıo",
@@ -18707,16 +18707,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/rks-2789"
   },
   {
-   "marka_adi": "Lynk&Co",
-   "kategori": "Otomotiv",
-   "kategoriler": [
-    "Otomotiv"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/lynk-co-2133.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/lynk-co-2133"
-  },
-  {
    "marka_adi": "Arora",
    "kategori": "Otomotiv",
    "kategoriler": [
@@ -18725,6 +18715,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/arora-2853.webp",
    "kanit_url": "https://boykotdedektifi.com/b/arora-2853"
+  },
+  {
+   "marka_adi": "Lynk&Co",
+   "kategori": "Otomotiv",
+   "kategoriler": [
+    "Otomotiv"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/lynk-co-2133.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/lynk-co-2133"
   },
   {
    "marka_adi": "FAW Group",
@@ -19047,6 +19047,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/sixt-3044"
   },
   {
+   "marka_adi": "Kymco",
+   "kategori": "Otomotiv",
+   "kategoriler": [
+    "Otomotiv"
+   ],
+   "boykot_durumu": "Şüpheli",
+   "resim_url": "https://boykotservisi.com/uploads/brands/kymco-2869.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/kymco-2869"
+  },
+  {
    "marka_adi": "GMC",
    "kategori": "Otomotiv",
    "kategoriler": [
@@ -19065,16 +19075,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/benelli-2875.webp",
    "kanit_url": "https://boykotdedektifi.com/b/benelli-2875"
-  },
-  {
-   "marka_adi": "Kymco",
-   "kategori": "Otomotiv",
-   "kategoriler": [
-    "Otomotiv"
-   ],
-   "boykot_durumu": "Şüpheli",
-   "resim_url": "https://boykotservisi.com/uploads/brands/kymco-2869.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/kymco-2869"
   },
   {
    "marka_adi": "Zontes",
@@ -19167,16 +19167,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/royal-enfield-2881"
   },
   {
-   "marka_adi": "VW Financial Services",
-   "kategori": "Otomotiv",
-   "kategoriler": [
-    "Otomotiv"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/vw-financial-services-2748.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/vw-financial-services-2748"
-  },
-  {
    "marka_adi": "QJ motor",
    "kategori": "Otomotiv",
    "kategoriler": [
@@ -19185,6 +19175,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/qj-motor-2859.webp",
    "kanit_url": "https://boykotdedektifi.com/b/qj-motor-2859"
+  },
+  {
+   "marka_adi": "VW Financial Services",
+   "kategori": "Otomotiv",
+   "kategoriler": [
+    "Otomotiv"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/vw-financial-services-2748.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/vw-financial-services-2748"
   },
   {
    "marka_adi": "Navistar",
@@ -19238,10 +19238,10 @@
   },
   {
    "marka_adi": "Motul",
-   "kategori": "Yakıt",
+   "kategori": "Otomotiv Ürünleri",
    "kategoriler": [
-    "Yakıt",
-    "Otomotiv Ürünleri"
+    "Otomotiv Ürünleri",
+    "Yakıt"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/motul-2483.webp",
@@ -19249,10 +19249,10 @@
   },
   {
    "marka_adi": "Lukoil",
-   "kategori": "Yakıt",
+   "kategori": "Otomotiv Ürünleri",
    "kategoriler": [
-    "Yakıt",
-    "Otomotiv Ürünleri"
+    "Otomotiv Ürünleri",
+    "Yakıt"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/lukoil-2482.webp",
@@ -19330,10 +19330,10 @@
   },
   {
    "marka_adi": "Wat mobilite",
-   "kategori": "Yakıt",
+   "kategori": "Otomotiv Ürünleri",
    "kategoriler": [
-    "Yakıt",
-    "Otomotiv Ürünleri"
+    "Otomotiv Ürünleri",
+    "Yakıt"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/wat-mobilite-2635.webp",
@@ -19391,10 +19391,10 @@
   },
   {
    "marka_adi": "Uno",
-   "kategori": "Oyuncak",
+   "kategori": "Oyun",
    "kategoriler": [
-    "Oyuncak",
-    "Oyun"
+    "Oyun",
+    "Oyuncak"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/uno-1951.webp",
@@ -19402,10 +19402,10 @@
   },
   {
    "marka_adi": "Sony",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Oyun",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Oyun"
+    "Oyun",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/sony-1902.webp",
@@ -19423,10 +19423,10 @@
   },
   {
    "marka_adi": "Xbox",
-   "kategori": "Teknolojik Cihazlar",
+   "kategori": "Oyun",
    "kategoriler": [
-    "Teknolojik Cihazlar",
-    "Oyun"
+    "Oyun",
+    "Teknolojik Cihazlar"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/xbox-265.webp",
@@ -19783,16 +19783,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/otobus-simulator-ultimate-2783"
   },
   {
-   "marka_adi": "Fortnite",
-   "kategori": "Oyun",
-   "kategoriler": [
-    "Oyun"
-   ],
-   "boykot_durumu": "İkincil Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/fortnite-3201.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/fortnite-3201"
-  },
-  {
    "marka_adi": "Call of Duty",
    "kategori": "Oyun",
    "kategoriler": [
@@ -19801,6 +19791,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/call-of-duty-3104.webp",
    "kanit_url": "https://boykotdedektifi.com/b/call-of-duty-3104"
+  },
+  {
+   "marka_adi": "Fortnite",
+   "kategori": "Oyun",
+   "kategoriler": [
+    "Oyun"
+   ],
+   "boykot_durumu": "İkincil Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/fortnite-3201.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/fortnite-3201"
   },
   {
    "marka_adi": "Delta Force",
@@ -19813,16 +19813,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/delta-force-3084"
   },
   {
-   "marka_adi": "E-Football Mobile",
-   "kategori": "Oyun",
-   "kategoriler": [
-    "Oyun"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/e-football-mobile-2682.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/e-football-mobile-2682"
-  },
-  {
    "marka_adi": "Döner efsanesi",
    "kategori": "Oyun",
    "kategoriler": [
@@ -19831,6 +19821,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/doner-efsanesi-3109.webp",
    "kanit_url": "https://boykotdedektifi.com/b/doner-efsanesi-3109"
+  },
+  {
+   "marka_adi": "E-Football Mobile",
+   "kategori": "Oyun",
+   "kategoriler": [
+    "Oyun"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/e-football-mobile-2682.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/e-football-mobile-2682"
   },
   {
    "marka_adi": "LOL PC",
@@ -20013,6 +20013,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/monopoly-go-3082"
   },
   {
+   "marka_adi": "8 Ball Poll",
+   "kategori": "Oyun",
+   "kategoriler": [
+    "Oyun"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/8-ball-poll-3098.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/8-ball-poll-3098"
+  },
+  {
    "marka_adi": "Mo.Co",
    "kategori": "Oyun",
    "kategoriler": [
@@ -20031,16 +20041,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/red-dead-redemption-3120.webp",
    "kanit_url": "https://boykotdedektifi.com/b/red-dead-redemption-3120"
-  },
-  {
-   "marka_adi": "8 Ball Poll",
-   "kategori": "Oyun",
-   "kategoriler": [
-    "Oyun"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/8-ball-poll-3098.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/8-ball-poll-3098"
   },
   {
    "marka_adi": "Steam Deck",
@@ -20463,16 +20463,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/jazwares-204"
   },
   {
-   "marka_adi": "Magic 8 Ball",
-   "kategori": "Oyuncak",
-   "kategoriler": [
-    "Oyuncak"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/magic-8-ball-1594.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/magic-8-ball-1594"
-  },
-  {
    "marka_adi": "Marvel",
    "kategori": "Oyuncak",
    "kategoriler": [
@@ -20481,6 +20471,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/marvel-3003.webp",
    "kanit_url": "https://boykotdedektifi.com/b/marvel-3003"
+  },
+  {
+   "marka_adi": "Magic 8 Ball",
+   "kategori": "Oyuncak",
+   "kategoriler": [
+    "Oyuncak"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/magic-8-ball-1594.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/magic-8-ball-1594"
   },
   {
    "marka_adi": "Tickle Me Elmo",
@@ -20533,16 +20533,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/cherry-merry-muffin-1213"
   },
   {
-   "marka_adi": "Pound Puppies",
-   "kategori": "Oyuncak",
-   "kategoriler": [
-    "Oyuncak"
-   ],
-   "boykot_durumu": "İkincil Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/pound-puppies-1729.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/pound-puppies-1729"
-  },
-  {
    "marka_adi": "Popples",
    "kategori": "Oyuncak",
    "kategoriler": [
@@ -20551,6 +20541,16 @@
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/popples-1728.webp",
    "kanit_url": "https://boykotdedektifi.com/b/popples-1728"
+  },
+  {
+   "marka_adi": "Pound Puppies",
+   "kategori": "Oyuncak",
+   "kategoriler": [
+    "Oyuncak"
+   ],
+   "boykot_durumu": "İkincil Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/pound-puppies-1729.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/pound-puppies-1729"
   },
   {
    "marka_adi": "Big Jim",
@@ -20754,10 +20754,10 @@
   },
   {
    "marka_adi": "Bref",
-   "kategori": "Yüzey Temizliği",
+   "kategori": "Parfüm-Koku Spreyleri",
    "kategoriler": [
-    "Yüzey Temizliği",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/bref-610.webp",
@@ -20825,11 +20825,11 @@
   },
   {
    "marka_adi": "Dettol",
-   "kategori": "Yüzey Temizliği",
+   "kategori": "Parfüm-Koku Spreyleri",
    "kategoriler": [
-    "Yüzey Temizliği",
+    "Parfüm-Koku Spreyleri",
     "Sabun",
-    "Parfüm-Koku Spreyleri"
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dettol-541.webp",
@@ -20977,10 +20977,10 @@
   },
   {
    "marka_adi": "Der General",
-   "kategori": "Yüzey Temizliği",
+   "kategori": "Parfüm-Koku Spreyleri",
    "kategoriler": [
-    "Yüzey Temizliği",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/der-general-1304.webp",
@@ -20988,10 +20988,10 @@
   },
   {
    "marka_adi": "Pinho Sol",
-   "kategori": "Yüzey Temizliği",
+   "kategori": "Parfüm-Koku Spreyleri",
    "kategoriler": [
-    "Yüzey Temizliği",
-    "Parfüm-Koku Spreyleri"
+    "Parfüm-Koku Spreyleri",
+    "Yüzey Temizliği"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/pinho-sol-1719.webp",
@@ -21249,10 +21249,10 @@
   },
   {
    "marka_adi": "Palmolive",
-   "kategori": "Saç Bakımı",
+   "kategori": "Sabun",
    "kategoriler": [
-    "Saç Bakımı",
-    "Sabun"
+    "Sabun",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/palmolive-1705.webp",
@@ -21260,10 +21260,10 @@
   },
   {
    "marka_adi": "Dove",
-   "kategori": "Saç Bakımı",
+   "kategori": "Sabun",
    "kategoriler": [
-    "Saç Bakımı",
-    "Sabun"
+    "Sabun",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dove-813.webp",
@@ -21301,10 +21301,10 @@
   },
   {
    "marka_adi": "Dove Men+Care",
-   "kategori": "Saç Bakımı",
+   "kategori": "Sabun",
    "kategoriler": [
-    "Saç Bakımı",
-    "Sabun"
+    "Sabun",
+    "Saç Bakımı"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dove-men-care-885.webp",
@@ -21342,10 +21342,10 @@
   },
   {
    "marka_adi": "Mrs. Meyers",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Sabun",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Sabun"
+    "Sabun",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/mrs-meyers-1634.webp",
@@ -21383,10 +21383,10 @@
   },
   {
    "marka_adi": "Method",
-   "kategori": "Temizlik-Diğer",
+   "kategori": "Sabun",
    "kategoriler": [
-    "Temizlik-Diğer",
-    "Sabun"
+    "Sabun",
+    "Temizlik-Diğer"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/method-1627.webp",
@@ -21903,16 +21903,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/natural-formula-1658"
   },
   {
-   "marka_adi": "Glem",
-   "kategori": "Saç Bakımı",
-   "kategoriler": [
-    "Saç Bakımı"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/glem-1409.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/glem-1409"
-  },
-  {
    "marka_adi": "Got2b",
    "kategori": "Saç Bakımı",
    "kategoriler": [
@@ -21921,6 +21911,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/got2b-1413.webp",
    "kanit_url": "https://boykotdedektifi.com/b/got2b-1413"
+  },
+  {
+   "marka_adi": "Glem",
+   "kategori": "Saç Bakımı",
+   "kategoriler": [
+    "Saç Bakımı"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/glem-1409.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/glem-1409"
   },
   {
    "marka_adi": "Seah",
@@ -22334,16 +22334,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/lilly-684"
   },
   {
-   "marka_adi": "Unisom",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/unisom-553.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/unisom-553"
-  },
-  {
    "marka_adi": "P&G Grup",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -22352,6 +22342,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/p-g-grup-538.webp",
    "kanit_url": "https://boykotdedektifi.com/b/p-g-grup-538"
+  },
+  {
+   "marka_adi": "Unisom",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/unisom-553.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/unisom-553"
   },
   {
    "marka_adi": "Rennie",
@@ -22904,16 +22904,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/canesten-1204"
   },
   {
-   "marka_adi": "Bama",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/bama-1168.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/bama-1168"
-  },
-  {
    "marka_adi": "Better Doc",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -22924,6 +22914,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/better-doc-1189"
   },
   {
+   "marka_adi": "Bama",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/bama-1168.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/bama-1168"
+  },
+  {
    "marka_adi": "Seven Seas",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -22932,6 +22932,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/seven-seas-1822.webp",
    "kanit_url": "https://boykotdedektifi.com/b/seven-seas-1822"
+  },
+  {
+   "marka_adi": "Bensdorp",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/bensdorp-1143.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/bensdorp-1143"
   },
   {
    "marka_adi": "Cepacol",
@@ -22972,16 +22982,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/aciclobene-1071.webp",
    "kanit_url": "https://boykotdedektifi.com/b/aciclobene-1071"
-  },
-  {
-   "marka_adi": "Bensdorp",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/bensdorp-1143.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/bensdorp-1143"
   },
   {
    "marka_adi": "ZzzQuil",
@@ -23124,16 +23124,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/influass-1468"
   },
   {
-   "marka_adi": "Dolobene",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/dolobene-1290.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/dolobene-1290"
-  },
-  {
    "marka_adi": "Mucobene",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -23144,16 +23134,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/mucobene-1628"
   },
   {
-   "marka_adi": "Priorix",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/priorix-1735.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/priorix-1735"
-  },
-  {
    "marka_adi": "Dobendan",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -23162,6 +23142,26 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/dobendan-1288.webp",
    "kanit_url": "https://boykotdedektifi.com/b/dobendan-1288"
+  },
+  {
+   "marka_adi": "Dolobene",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/dolobene-1290.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/dolobene-1290"
+  },
+  {
+   "marka_adi": "Priorix",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/priorix-1735.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/priorix-1735"
   },
   {
    "marka_adi": "Glucobay",
@@ -23224,6 +23224,26 @@
    "kanit_url": "https://boykotdedektifi.com/b/ratiodolor-1775"
   },
   {
+   "marka_adi": "Zühre Ana",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/zuhre-ana-2841.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/zuhre-ana-2841"
+  },
+  {
+   "marka_adi": "Klorhex",
+   "kategori": "Sağlık",
+   "kategoriler": [
+    "Sağlık"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/klorhex-2990.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/klorhex-2990"
+  },
+  {
    "marka_adi": "Scope",
    "kategori": "Sağlık",
    "kategoriler": [
@@ -23242,26 +23262,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/sustagen-1868.webp",
    "kanit_url": "https://boykotdedektifi.com/b/sustagen-1868"
-  },
-  {
-   "marka_adi": "Klorhex",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/klorhex-2990.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/klorhex-2990"
-  },
-  {
-   "marka_adi": "Zühre Ana",
-   "kategori": "Sağlık",
-   "kategoriler": [
-    "Sağlık"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/zuhre-ana-2841.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/zuhre-ana-2841"
   },
   {
    "marka_adi": "Laxbene",
@@ -24215,10 +24215,10 @@
   },
   {
    "marka_adi": "ZIM",
-   "kategori": "Şirket",
+   "kategori": "Seyahat-Konaklama",
    "kategoriler": [
-    "Şirket",
-    "Seyahat-Konaklama"
+    "Seyahat-Konaklama",
+    "Şirket"
    ],
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/zim-158.webp",
@@ -24555,16 +24555,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/maltepe-sigara-2674"
   },
   {
-   "marka_adi": "Vogue Sigara",
-   "kategori": "Sigara",
-   "kategoriler": [
-    "Sigara"
-   ],
-   "boykot_durumu": "İkincil Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/vogue-sigara-2676.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/vogue-sigara-2676"
-  },
-  {
    "marka_adi": "Tekel 2001",
    "kategori": "Sigara",
    "kategoriler": [
@@ -24573,6 +24563,16 @@
    "boykot_durumu": "İkincil Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/tekel-2001-2672.webp",
    "kanit_url": "https://boykotdedektifi.com/b/tekel-2001-2672"
+  },
+  {
+   "marka_adi": "Vogue Sigara",
+   "kategori": "Sigara",
+   "kategoriler": [
+    "Sigara"
+   ],
+   "boykot_durumu": "İkincil Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/vogue-sigara-2676.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/vogue-sigara-2676"
   },
   {
    "marka_adi": "Rothmans",
@@ -24785,16 +24785,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/uni-co-sigorta-3257"
   },
   {
-   "marka_adi": "Bereket sigorta",
-   "kategori": "Sigorta",
-   "kategoriler": [
-    "Sigorta"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/bereket-sigorta-2624.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/bereket-sigorta-2624"
-  },
-  {
    "marka_adi": "QUICK sigorta",
    "kategori": "Sigorta",
    "kategoriler": [
@@ -24803,6 +24793,16 @@
    "boykot_durumu": "Şüpheli",
    "resim_url": "https://boykotservisi.com/uploads/brands/quick-sigorta-3248.webp",
    "kanit_url": "https://boykotdedektifi.com/b/quick-sigorta-3248"
+  },
+  {
+   "marka_adi": "Bereket sigorta",
+   "kategori": "Sigorta",
+   "kategoriler": [
+    "Sigorta"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/bereket-sigorta-2624.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/bereket-sigorta-2624"
   },
   {
    "marka_adi": "Doğa Sigorta",
@@ -25616,16 +25616,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/bolton-group-1137"
   },
   {
-   "marka_adi": "Diplomat®",
-   "kategori": "Şirket",
-   "kategoriler": [
-    "Şirket"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/diplomat-1321.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/diplomat-1321"
-  },
-  {
    "marka_adi": "Related",
    "kategori": "Şirket",
    "kategoriler": [
@@ -25634,6 +25624,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/related-1803.webp",
    "kanit_url": "https://boykotdedektifi.com/b/related-1803"
+  },
+  {
+   "marka_adi": "Diplomat®",
+   "kategori": "Şirket",
+   "kategoriler": [
+    "Şirket"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/diplomat-1321.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/diplomat-1321"
   },
   {
    "marka_adi": "Tramondi",
@@ -25656,16 +25656,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/ingage-1486"
   },
   {
-   "marka_adi": "Nebius",
-   "kategori": "Şirket",
-   "kategoriler": [
-    "Şirket"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/nebius-2530.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/nebius-2530"
-  },
-  {
    "marka_adi": "GP Batteries",
    "kategori": "Şirket",
    "kategoriler": [
@@ -25674,6 +25664,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/gp-batteries-2964.webp",
    "kanit_url": "https://boykotdedektifi.com/b/gp-batteries-2964"
+  },
+  {
+   "marka_adi": "Nebius",
+   "kategori": "Şirket",
+   "kategoriler": [
+    "Şirket"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/nebius-2530.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/nebius-2530"
   },
   {
    "marka_adi": "LVMH Bernard AC",
@@ -26987,16 +26987,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/aynes-3271"
   },
   {
-   "marka_adi": "OAK",
-   "kategori": "Süt Ürünleri",
-   "kategoriler": [
-    "Süt Ürünleri"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/oak-1696.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/oak-1696"
-  },
-  {
    "marka_adi": "Gönenli",
    "kategori": "Süt Ürünleri",
    "kategoriler": [
@@ -27005,6 +26995,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/gonenli-2963.webp",
    "kanit_url": "https://boykotdedektifi.com/b/gonenli-2963"
+  },
+  {
+   "marka_adi": "OAK",
+   "kategori": "Süt Ürünleri",
+   "kategoriler": [
+    "Süt Ürünleri"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/oak-1696.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/oak-1696"
   },
   {
    "marka_adi": "Provamel",
@@ -27627,6 +27627,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/fmc-2704"
   },
   {
+   "marka_adi": "Genesis Seeds",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/genesis-seeds-2723.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/genesis-seeds-2723"
+  },
+  {
    "marka_adi": "Hektas",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
@@ -27647,16 +27657,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/van-iperen-2719"
   },
   {
-   "marka_adi": "Genesis Seeds",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/genesis-seeds-2723.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/genesis-seeds-2723"
-  },
-  {
    "marka_adi": "Nuform",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
@@ -27665,16 +27665,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/nuform-2706.webp",
    "kanit_url": "https://boykotdedektifi.com/b/nuform-2706"
-  },
-  {
-   "marka_adi": "Haifa Group",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/haifa-group-2714.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/haifa-group-2714"
   },
   {
    "marka_adi": "Seminis Seeds",
@@ -27695,6 +27685,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/sumitomo-chemical-2707.webp",
    "kanit_url": "https://boykotdedektifi.com/b/sumitomo-chemical-2707"
+  },
+  {
+   "marka_adi": "Haifa Group",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/haifa-group-2714.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/haifa-group-2714"
   },
   {
    "marka_adi": "erkunt traktör",
@@ -27727,14 +27727,14 @@
    "kanit_url": "https://boykotdedektifi.com/b/upl-2705"
   },
   {
-   "marka_adi": "aydın pulluk",
+   "marka_adi": "Koppert Biological",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
     "Tarım-Ziraat"
    ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/aydin-pulluk-3074.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/aydin-pulluk-3074"
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/koppert-biological-2712.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/koppert-biological-2712"
   },
   {
    "marka_adi": "Jumars Seeds",
@@ -27747,24 +27747,14 @@
    "kanit_url": "https://boykotdedektifi.com/b/jumars-seeds-2725"
   },
   {
-   "marka_adi": "Koppert Biological",
+   "marka_adi": "aydın pulluk",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
     "Tarım-Ziraat"
    ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/koppert-biological-2712.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/koppert-biological-2712"
-  },
-  {
-   "marka_adi": "Hazera Seeds",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/hazera-seeds-2720.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/hazera-seeds-2720"
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/aydin-pulluk-3074.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/aydin-pulluk-3074"
   },
   {
    "marka_adi": "netafim",
@@ -27777,14 +27767,14 @@
    "kanit_url": "https://boykotdedektifi.com/b/netafim-2801"
   },
   {
-   "marka_adi": "Agrobest",
+   "marka_adi": "Hazera Seeds",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
     "Tarım-Ziraat"
    ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/agrobest-2806.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/agrobest-2806"
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/hazera-seeds-2720.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/hazera-seeds-2720"
   },
   {
    "marka_adi": "Azelis",
@@ -27795,6 +27785,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/azelis-2711.webp",
    "kanit_url": "https://boykotdedektifi.com/b/azelis-2711"
+  },
+  {
+   "marka_adi": "Agrobest",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/agrobest-2806.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/agrobest-2806"
   },
   {
    "marka_adi": "ICL Group",
@@ -27837,16 +27837,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/sadeh-2715"
   },
   {
-   "marka_adi": "Ertar kimya",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/ertar-kimya-3080.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/ertar-kimya-3080"
-  },
-  {
    "marka_adi": "Top Seeds International",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
@@ -27855,6 +27845,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/top-seeds-international-2722.webp",
    "kanit_url": "https://boykotdedektifi.com/b/top-seeds-international-2722"
+  },
+  {
+   "marka_adi": "Ertar kimya",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/ertar-kimya-3080.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/ertar-kimya-3080"
   },
   {
    "marka_adi": "Lidorr Elements",
@@ -27867,16 +27867,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/lidorr-elements-2710"
   },
   {
-   "marka_adi": "Agrolev Chemicals",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/agrolev-chemicals-2709.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/agrolev-chemicals-2709"
-  },
-  {
    "marka_adi": "VGİ",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
@@ -27885,6 +27875,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/vgi-2716.webp",
    "kanit_url": "https://boykotdedektifi.com/b/vgi-2716"
+  },
+  {
+   "marka_adi": "Agrolev Chemicals",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/agrolev-chemicals-2709.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/agrolev-chemicals-2709"
   },
   {
    "marka_adi": "gülmak",
@@ -27897,16 +27897,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/gulmak-3073"
   },
   {
-   "marka_adi": "Galilee seeds",
-   "kategori": "Tarım-Ziraat",
-   "kategoriler": [
-    "Tarım-Ziraat"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/galilee-seeds-2773.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/galilee-seeds-2773"
-  },
-  {
    "marka_adi": "agrom agricaltural",
    "kategori": "Tarım-Ziraat",
    "kategoriler": [
@@ -27915,6 +27905,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/agrom-agricaltural-2804.webp",
    "kanit_url": "https://boykotdedektifi.com/b/agrom-agricaltural-2804"
+  },
+  {
+   "marka_adi": "Galilee seeds",
+   "kategori": "Tarım-Ziraat",
+   "kategoriler": [
+    "Tarım-Ziraat"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/galilee-seeds-2773.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/galilee-seeds-2773"
   },
   {
    "marka_adi": "nunhems",
@@ -28507,16 +28507,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/alcatel-2451"
   },
   {
-   "marka_adi": "Mova",
-   "kategori": "Teknolojik Cihazlar",
-   "kategoriler": [
-    "Teknolojik Cihazlar"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/mova-3016.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/mova-3016"
-  },
-  {
    "marka_adi": "Powertec",
    "kategori": "Teknolojik Cihazlar",
    "kategoriler": [
@@ -28527,11 +28517,21 @@
    "kanit_url": "https://boykotdedektifi.com/b/powertec-3152"
   },
   {
-   "marka_adi": "Electrip",
-   "kategori": "Yakıt",
+   "marka_adi": "Mova",
+   "kategori": "Teknolojik Cihazlar",
    "kategoriler": [
-    "Yakıt",
     "Teknolojik Cihazlar"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/mova-3016.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/mova-3016"
+  },
+  {
+   "marka_adi": "Electrip",
+   "kategori": "Teknolojik Cihazlar",
+   "kategoriler": [
+    "Teknolojik Cihazlar",
+    "Yakıt"
    ],
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/electrip-1364.webp",
@@ -28848,16 +28848,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/amazon-web-services-2903"
   },
   {
-   "marka_adi": "Leica Camera",
-   "kategori": "Teknolojik Cihazlar",
-   "kategoriler": [
-    "Teknolojik Cihazlar"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/leica-camera-2835.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/leica-camera-2835"
-  },
-  {
    "marka_adi": "ASKO",
    "kategori": "Teknolojik Cihazlar",
    "kategoriler": [
@@ -28866,6 +28856,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/asko-2765.webp",
    "kanit_url": "https://boykotdedektifi.com/b/asko-2765"
+  },
+  {
+   "marka_adi": "Leica Camera",
+   "kategori": "Teknolojik Cihazlar",
+   "kategoriler": [
+    "Teknolojik Cihazlar"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/leica-camera-2835.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/leica-camera-2835"
   },
   {
    "marka_adi": "Daewoo",
@@ -29428,16 +29428,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/maydanoz-doner-2760"
   },
   {
-   "marka_adi": "Arifoğlu",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/arifoglu-967.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/arifoglu-967"
-  },
-  {
    "marka_adi": "Bizim Mutfak",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -29448,14 +29438,14 @@
    "kanit_url": "https://boykotdedektifi.com/b/bizim-mutfak-2883"
   },
   {
-   "marka_adi": "Flora",
+   "marka_adi": "Arifoğlu",
    "kategori": "Temel Gıda",
    "kategoriler": [
     "Temel Gıda"
    ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/flora-166.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/flora-166"
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/arifoglu-967.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/arifoglu-967"
   },
   {
    "marka_adi": "UNO ekmek",
@@ -29466,6 +29456,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/uno-ekmek-3055.webp",
    "kanit_url": "https://boykotdedektifi.com/b/uno-ekmek-3055"
+  },
+  {
+   "marka_adi": "Flora",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/flora-166.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/flora-166"
   },
   {
    "marka_adi": "Hellmann’s",
@@ -29838,16 +29838,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/healthy-boy-1458"
   },
   {
-   "marka_adi": "Blue Band",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/blue-band-1190.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/blue-band-1190"
-  },
-  {
    "marka_adi": "E-Bebek",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -29856,6 +29846,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/e-bebek-2845.webp",
    "kanit_url": "https://boykotdedektifi.com/b/e-bebek-2845"
+  },
+  {
+   "marka_adi": "Blue Band",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/blue-band-1190.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/blue-band-1190"
   },
   {
    "marka_adi": "Tazepan",
@@ -29878,16 +29878,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/bizim-vatan-3148"
   },
   {
-   "marka_adi": "Flavaco",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/flavaco-1398.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/flavaco-1398"
-  },
-  {
    "marka_adi": "Çokça",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -29896,6 +29886,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/cokca-3288.webp",
    "kanit_url": "https://boykotdedektifi.com/b/cokca-3288"
+  },
+  {
+   "marka_adi": "Flavaco",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/flavaco-1398.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/flavaco-1398"
   },
   {
    "marka_adi": "Perfect Snacks",
@@ -30058,16 +30058,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/uncle-ben-s-1948"
   },
   {
-   "marka_adi": "Launcheables",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/luncheables.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/launcheables-1566"
-  },
-  {
    "marka_adi": "Efsane",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -30078,6 +30068,16 @@
    "kanit_url": "https://boykotdedektifi.com/b/efsane-3226"
   },
   {
+   "marka_adi": "Launcheables",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotdedektifi.com/assets/images/logo/brand4/luncheables.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/launcheables-1566"
+  },
+  {
    "marka_adi": "Mondamin",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -30086,6 +30086,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/mondamin-1623.webp",
    "kanit_url": "https://boykotdedektifi.com/b/mondamin-1623"
+  },
+  {
+   "marka_adi": "kühne",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/kuhne-3303.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/kuhne-3303"
   },
   {
    "marka_adi": "Roma coco",
@@ -30106,16 +30116,6 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/chirat-1249.webp",
    "kanit_url": "https://boykotdedektifi.com/b/chirat-1249"
-  },
-  {
-   "marka_adi": "kühne",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/kuhne-3303.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/kuhne-3303"
   },
   {
    "marka_adi": "Miracel Whip",
@@ -30148,16 +30148,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/clif-1259"
   },
   {
-   "marka_adi": "Natreen",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Boykot",
-   "resim_url": "https://boykotservisi.com/uploads/brands/natreen-1657.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/natreen-1657"
-  },
-  {
    "marka_adi": "M.Z. Ege Çiğ Köfte",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -30166,6 +30156,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/m-z-ege-cig-kofte-3001.webp",
    "kanit_url": "https://boykotdedektifi.com/b/m-z-ege-cig-kofte-3001"
+  },
+  {
+   "marka_adi": "Natreen",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Boykot",
+   "resim_url": "https://boykotservisi.com/uploads/brands/natreen-1657.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/natreen-1657"
   },
   {
    "marka_adi": "Be-Kind",
@@ -30258,16 +30258,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/emin-3223"
   },
   {
-   "marka_adi": "Proteinocean",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/proteinocean-3315.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/proteinocean-3315"
-  },
-  {
    "marka_adi": "dudomi nuddle",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -30276,6 +30266,16 @@
    "boykot_durumu": "Uygun",
    "resim_url": "https://boykotservisi.com/uploads/brands/dudomi-nuddle-3209.webp",
    "kanit_url": "https://boykotdedektifi.com/b/dudomi-nuddle-3209"
+  },
+  {
+   "marka_adi": "Proteinocean",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/proteinocean-3315.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/proteinocean-3315"
   },
   {
    "marka_adi": "donas",
@@ -30318,16 +30318,6 @@
    "kanit_url": "https://boykotdedektifi.com/b/gazi-peynircilik-2888"
   },
   {
-   "marka_adi": "Cebel",
-   "kategori": "Temel Gıda",
-   "kategoriler": [
-    "Temel Gıda"
-   ],
-   "boykot_durumu": "Uygun",
-   "resim_url": "https://boykotservisi.com/uploads/brands/cebel-2927.webp",
-   "kanit_url": "https://boykotdedektifi.com/b/cebel-2927"
-  },
-  {
    "marka_adi": "RIOBA",
    "kategori": "Temel Gıda",
    "kategoriler": [
@@ -30336,6 +30326,16 @@
    "boykot_durumu": "Boykot",
    "resim_url": "https://boykotservisi.com/uploads/brands/rioba-3039.webp",
    "kanit_url": "https://boykotdedektifi.com/b/rioba-3039"
+  },
+  {
+   "marka_adi": "Cebel",
+   "kategori": "Temel Gıda",
+   "kategoriler": [
+    "Temel Gıda"
+   ],
+   "boykot_durumu": "Uygun",
+   "resim_url": "https://boykotservisi.com/uploads/brands/cebel-2927.webp",
+   "kanit_url": "https://boykotdedektifi.com/b/cebel-2927"
   },
   {
    "marka_adi": "Destan (baharat)",
